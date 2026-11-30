@@ -112,19 +112,6 @@ LOCATION:Seven Dials Market\, Covent Garden\, London\, London
 URL:https://www.sevendialsmarket.com/whats-on/white-christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_4a177c0a7ead4ff19b60e253d1aea974-occ_7c42e183373844e9885a584908b
- 0a57f@thingstodoinyourcity
-DTSTAMP:20261126T222950Z
-DTSTART;VALUE=DATE:20261129
-SUMMARY:The Lord of the Rings: The Fellowship of the Ring in Concert
-DESCRIPTION:Howard Shore's score plays live under the first film on a 60f
- t screen. Royal Philharmonic Orchestra and Crouch End Festival Chorus pe
- rform for the 25th anniversary.\nhttps://www.theo2.co.uk/events/detail/t
- he-lord-of-the-rings
-LOCATION:The O2\, The O2\, Peninsula Square\, London SE10 0DX\, London
-URL:https://www.theo2.co.uk/events/detail/the-lord-of-the-rings
-END:VEVENT
-BEGIN:VEVENT
 UID:cand_0b758994f8e649aab3ba9f3e2af1f38f-occ_33926bbb825849dbab8be320c61
  67322@thingstodoinyourcity
 DTSTAMP:20261121T035647Z
@@ -203,37 +190,6 @@ URL:https://www.serpentinegalleries.org/whats-on/justin-caguiat-change-ri
  nging
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_90c51a8413aa4e44ada63e0a0401e8f6-occ_f6a33c1259e44ae487af75e971f
- 6e76c@thingstodoinyourcity
-DTSTAMP:20261125T205343Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261129
-SUMMARY:French Film Festival London
-DESCRIPTION:40 Gallic films over two weeks\, with UK premieres\, restored
-  classics and documentaries. Highlights include The Birthday Party with 
- Monica Bellucci and Fjord.\nPrice: From £10\nhttps://www.institut-franc
- ais.org.uk/festivals-and-series/french-film-festival-london/
-LOCATION:Ciné Lumière\, Ciné Lumière Institut Français 17 Queensberr
- y Place London SW7 2DT\, South Kensington\, London
-URL:https://www.institut-francais.org.uk/festivals-and-series/french-film
- -festival-london/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_90c51a8413aa4e44ada63e0a0401e8f6-occ_039f91e57b384002a2edbef0247
- a8511@thingstodoinyourcity
-DTSTAMP:20261125T205343Z
-DTSTART;VALUE=DATE:20261129
-SUMMARY:French Film Festival London
-DESCRIPTION:40 Gallic films over two weeks\, with UK premieres\, restored
-  classics and documentaries. Highlights include The Birthday Party with 
- Monica Bellucci and Fjord.\nPrice: From £10\nhttps://www.institut-franc
- ais.org.uk/festivals-and-series/french-film-festival-london/
-LOCATION:Ciné Lumière\, Ciné Lumière Institut Français 17 Queensberr
- y Place London SW7 2DT\, South Kensington\, London
-URL:https://www.institut-francais.org.uk/festivals-and-series/french-film
- -festival-london/
-END:VEVENT
-BEGIN:VEVENT
 UID:cand_90c51a8413aa4e44ada63e0a0401e8f6-occ_f2b695662477414c9c2b7f5ef4e
  6a1cf@thingstodoinyourcity
 DTSTAMP:20261125T205343Z
@@ -292,6 +248,21 @@ LOCATION:Ciné Lumière\, Ciné Lumière Institut Français 17 Queensberr
  y Place London SW7 2DT\, South Kensington\, London
 URL:https://www.institut-francais.org.uk/festivals-and-series/french-film
  -festival-london/
+END:VEVENT
+BEGIN:VEVENT
+UID:cand_9611d2047ba54ee2ab5a52f4acd75278-occ_694b1ad078c64b7a8e20bd16d1b
+ 91929@thingstodoinyourcity
+DTSTAMP:20261123T220157Z
+DTSTART:20261203T070000Z
+DTEND:20261203T130000Z
+SUMMARY:Tottenham Car Boot Sale
+DESCRIPTION:A Thursday morning car boot sale with up to 70 sellers on the
+  car park of Tottenham Community Sports Centre\, running since 1995.\nPr
+ ice: Free entry for buyers\nhttps://www.countrysidepromotions.co.uk/car-
+ boots/tottenham-car-boot
+LOCATION:Tottenham Community Sports Centre\, Tottenham Community Sports C
+ entre\, 701-703 High Road\, Haringey\, N17 8AD\, Tottenham\, London
+URL:https://www.countrysidepromotions.co.uk/car-boots/tottenham-car-boot
 END:VEVENT
 BEGIN:VEVENT
 UID:cand_8ae1fede9bc442509c9f09838e045445-occ_efbefda847014075ae48084c44d
