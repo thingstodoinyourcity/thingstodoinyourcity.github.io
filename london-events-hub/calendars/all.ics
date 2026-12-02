@@ -205,18 +205,19 @@ URL:https://www.institut-francais.org.uk/festivals-and-series/french-film
  -festival-london/
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_9611d2047ba54ee2ab5a52f4acd75278-occ_694b1ad078c64b7a8e20bd16d1b
- 91929@thingstodoinyourcity
-DTSTAMP:20261123T220157Z
+UID:cand_9611d2047ba54ee2ab5a52f4acd75278-occ_ab136ee696db40978caad16ff69
+ 78dab@thingstodoinyourcity
+DTSTAMP:20261202T033324Z
 DTSTART:20261203T070000Z
 DTEND:20261203T130000Z
 SUMMARY:Tottenham Car Boot Sale
 DESCRIPTION:A Thursday morning car boot sale with up to 70 sellers on the
   car park of Tottenham Community Sports Centre\, running since 1995.\nPr
- ice: Free entry for buyers\nhttps://www.countrysidepromotions.co.uk/car-
- boots/tottenham-car-boot
+ ice: Free\nhttps://www.countrysidepromotions.co.uk/car-boots/tottenham-c
+ ar-boot
 LOCATION:Tottenham Community Sports Centre\, Tottenham Community Sports C
- entre\, 701-703 High Road\, Haringey\, N17 8AD\, Tottenham\, London
+ entre\, 701-703 High Road\, Haringey\, N17 8AD\, Haringey\, Greater Lond
+ on\, London
 URL:https://www.countrysidepromotions.co.uk/car-boots/tottenham-car-boot
 END:VEVENT
 BEGIN:VEVENT
@@ -332,6 +333,22 @@ UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_45eef5424ca84c159d198d4a526
  84ad8@thingstodoinyourcity
 DTSTAMP:20261127T023917Z
 DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270103
+SUMMARY:Christmas at Kew
+DESCRIPTION:An illuminated after-dark light trail through Kew Gardens\, w
+ ith installations set to music and festive food stops. New adults-only e
+ venings on 3 and 9 December.\nPrice: £36\, children 4-15 £23\, under-4
+ s free\; £1 booking fee\nhttps://www.kew.org/kew-gardens/whats-on/chris
+ tmas
+LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
+ TW9 3AE\, Kew\, London
+URL:https://www.kew.org/kew-gardens/whats-on/christmas
+END:VEVENT
+BEGIN:VEVENT
+UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_b3c3b0cf0d6a45adbf2cc3189df
+ 5868e@thingstodoinyourcity
+DTSTAMP:20261127T023917Z
+DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20270103
 SUMMARY:Christmas at Kew
 DESCRIPTION:An illuminated after-dark light trail through Kew Gardens\, w
