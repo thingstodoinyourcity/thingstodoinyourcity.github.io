@@ -10,14 +10,14 @@ X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
 UID:cand_29bcebf52719460fafb119aa3201c623-occ_ff6289668c1d44e38ce7b4c0e16
  c44e4@thingstodoinyourcity
-DTSTAMP:20261127T080124Z
+DTSTAMP:20261202T014451Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261231
 SUMMARY:London Museum opens in Smithfield
-DESCRIPTION:Explore thousands of years of London's history through galler
- ies\, themed tours and never-before-seen objects. Food\, shopping and ev
- ening programming extend the visit.\nPrice: Free\; booking recommended\n
- https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/
+DESCRIPTION:Explore galleries\, themed tours and never-before-seen object
+ s spanning thousands of years of London's history. Food\, shopping and e
+ vening programming extend the visit.\nPrice: Free\; booking recommended\
+ nhttps://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/
 LOCATION:London Museum\, Smithfield\, London EC1A 9AG\, Smithfield\, Lond
  on
 URL:https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission
@@ -52,36 +52,6 @@ DESCRIPTION:Skate outdoors in Greenwich's UNESCO World Heritage Site with
 LOCATION:The Queen's House\, Romney Rd\, London SE10 9NF\, Greenwich\, Lo
  ndon
 URL:https://thequeenshouseicerink.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_24ce6e34ee224ddf9d93b92bd3cea978-occ_a0020352682849f7941fc7d0315
- a3b3d@thingstodoinyourcity
-DTSTAMP:20261125T162922Z
-DTSTART:20261212T110000Z
-DTEND:20261212T170000Z
-SUMMARY:Urban Makers Christmas Market
-DESCRIPTION:The 11th Urban Makers Christmas market brings 50 designers ea
- ch day with handmade gifts and homewares. The Urban Makers Feast serves 
- festive food and drink.\nPrice: FREE ENTRY\nhttps://urbanmakers.co.uk/ch
- ristmas-market-mile-end-ecology-pavilion
-LOCATION:The Ecology Pavilion\, 125 Grove Road E3 5RP\, Mile End Park\, L
- ondon
-URL:https://urbanmakers.co.uk/christmas-market-mile-end-ecology-pavilion
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_24ce6e34ee224ddf9d93b92bd3cea978-occ_279b022e636741faaf5678767c0
- 2b883@thingstodoinyourcity
-DTSTAMP:20261125T162922Z
-DTSTART:20261213T110000Z
-DTEND:20261213T170000Z
-SUMMARY:Urban Makers Christmas Market
-DESCRIPTION:The 11th Urban Makers Christmas market brings 50 designers ea
- ch day with handmade gifts and homewares. The Urban Makers Feast serves 
- festive food and drink.\nPrice: FREE ENTRY\nhttps://urbanmakers.co.uk/ch
- ristmas-market-mile-end-ecology-pavilion
-LOCATION:The Ecology Pavilion\, 125 Grove Road E3 5RP\, Mile End Park\, L
- ondon
-URL:https://urbanmakers.co.uk/christmas-market-mile-end-ecology-pavilion
 END:VEVENT
 BEGIN:VEVENT
 UID:cand_be265cdf2c4945d8a75d69704974c4e0-occ_fcf9703fcd2b4fcf8b1608eeed8
@@ -203,21 +173,6 @@ DESCRIPTION:Around 50 indoor and outdoor stalls offer second-hand goods a
 LOCATION:Princess May School\, Princess May School\, Barretts Grove\, Sto
  ke Newington\, London\, Hackney\, N16 8DF\, Hackney\, London
 URL:https://www.londoncarboot.com/venues/princess-may-school/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_90c51a8413aa4e44ada63e0a0401e8f6-occ_726225f3edcf45f7812793573bc
- b6e10@thingstodoinyourcity
-DTSTAMP:20261125T205343Z
-DTSTART;VALUE=DATE:20261201
-SUMMARY:French Film Festival London
-DESCRIPTION:40 Gallic films over two weeks\, with UK premieres\, restored
-  classics and documentaries. Highlights include The Birthday Party with 
- Monica Bellucci and Fjord.\nPrice: From £10\nhttps://www.institut-franc
- ais.org.uk/festivals-and-series/french-film-festival-london/
-LOCATION:Various Venues\, Ciné Lumière Institut Français 17 Queensberr
- y Place London SW7 2DT\, South Kensington\, London
-URL:https://www.institut-francais.org.uk/festivals-and-series/french-film
- -festival-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:cand_90c51a8413aa4e44ada63e0a0401e8f6-occ_b06a1aa15f3e42579731b7e3124
