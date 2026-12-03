@@ -26,14 +26,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_7a5df9027aa944beab5096abc131edce-occ_b81f4122d682457c802695b9dd7
  5fd95@thingstodoinyourcity
-DTSTAMP:20261127T185444Z
+DTSTAMP:20261203T020429Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20270103
 SUMMARY:The Queen's House Ice Rink
-DESCRIPTION:Skate outdoors in Greenwich's UNESCO World Heritage Site with
-  Thames and Canary Wharf views. Special sessions for toddlers\, students
-  and SEND families.\nPrice: Adults from £19\; children from £16.50\; f
- amilies from £49.95\nhttps://thequeenshouseicerink.com/
+DESCRIPTION:Skate outdoors in Greenwich's UNESCO World Heritage Site\, wi
+ th Thames and Canary Wharf views. Special sessions run for toddlers\, st
+ udents and SEND families.\nPrice: Adults from £19\; children from £16.
+ 50\; families from £49.95\nhttps://thequeenshouseicerink.com/
 LOCATION:The Queen's House\, Romney Rd\, London SE10 9NF\, Greenwich\, Lo
  ndon
 URL:https://thequeenshouseicerink.com/
@@ -41,14 +41,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_7a5df9027aa944beab5096abc131edce-occ_72d3821c12174b8e81b032b43d0
  484d3@thingstodoinyourcity
-DTSTAMP:20261127T185444Z
+DTSTAMP:20261203T020429Z
 DTSTART:20261118T100000Z
 DTEND:20270103T210000Z
 SUMMARY:The Queen's House Ice Rink
-DESCRIPTION:Skate outdoors in Greenwich's UNESCO World Heritage Site with
-  Thames and Canary Wharf views. Special sessions for toddlers\, students
-  and SEND families.\nPrice: Adults from £19\; children from £16.50\; f
- amilies from £49.95\nhttps://thequeenshouseicerink.com/
+DESCRIPTION:Skate outdoors in Greenwich's UNESCO World Heritage Site\, wi
+ th Thames and Canary Wharf views. Special sessions run for toddlers\, st
+ udents and SEND families.\nPrice: Adults from £19\; children from £16.
+ 50\; families from £49.95\nhttps://thequeenshouseicerink.com/
 LOCATION:The Queen's House\, Romney Rd\, London SE10 9NF\, Greenwich\, Lo
  ndon
 URL:https://thequeenshouseicerink.com/
@@ -99,9 +99,23 @@ LOCATION:The Ecology Pavilion\, 125 Grove Road\, London E3 5RP\, Mile End
 URL:https://urbanmakers.co.uk/christmas-market-mile-end-ecology-pavilion
 END:VEVENT
 BEGIN:VEVENT
+UID:cand_be265cdf2c4945d8a75d69704974c4e0-occ_685431d1d4b14a6aa509bffd1f8
+ 1b1f3@thingstodoinyourcity
+DTSTAMP:20261203T012120Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261231
+SUMMARY:White Christmas at Seven Dials Market
+DESCRIPTION:Snow falls inside the Covent Garden food hall every day at 3p
+ m and 8pm\, with Baileys cocktails\, traders' festive specials and live 
+ music on Fridays and Saturdays.\nPrice: Free\nhttps://www.sevendialsmark
+ et.com/whats-on/white-christmas/
+LOCATION:Seven Dials Market\, Covent Garden\, London\, London
+URL:https://www.sevendialsmarket.com/whats-on/white-christmas/
+END:VEVENT
+BEGIN:VEVENT
 UID:cand_be265cdf2c4945d8a75d69704974c4e0-occ_a9878ba6cf0b4dcb9a94e2adbb6
  2b520@thingstodoinyourcity
-DTSTAMP:20261129T075501Z
+DTSTAMP:20261203T012120Z
 DTSTART:20261113T150000Z
 DTEND;VALUE=DATE:20261231
 SUMMARY:White Christmas at Seven Dials Market
@@ -109,8 +123,7 @@ DESCRIPTION:Snow falls inside the Covent Garden food hall every day at 3p
  m and 8pm\, with Baileys cocktails\, traders' festive specials and live 
  music on Fridays and Saturdays.\nPrice: Free\nhttps://www.sevendialsmark
  et.com/whats-on/white-christmas/
-LOCATION:Seven Dials Market\, Covent Garden\, London\, Covent Garden\, Lo
- ndon\, London
+LOCATION:Seven Dials Market\, Covent Garden\, London\, London
 URL:https://www.sevendialsmarket.com/whats-on/white-christmas/
 END:VEVENT
 BEGIN:VEVENT
@@ -223,21 +236,6 @@ LOCATION:Princess May School\, Princess May School\, Barretts Grove\, Sto
 URL:https://www.londoncarboot.com/venues/princess-may-school/
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_90c51a8413aa4e44ada63e0a0401e8f6-occ_b06a1aa15f3e42579731b7e3124
- e995b@thingstodoinyourcity
-DTSTAMP:20261125T205343Z
-DTSTART;VALUE=DATE:20261202
-SUMMARY:French Film Festival London
-DESCRIPTION:40 Gallic films over two weeks\, with UK premieres\, restored
-  classics and documentaries. Highlights include The Birthday Party with 
- Monica Bellucci and Fjord.\nPrice: From £10\nhttps://www.institut-franc
- ais.org.uk/festivals-and-series/french-film-festival-london/
-LOCATION:Various Venues\, Ciné Lumière Institut Français 17 Queensberr
- y Place London SW7 2DT\, South Kensington\, London
-URL:https://www.institut-francais.org.uk/festivals-and-series/french-film
- -festival-london/
-END:VEVENT
-BEGIN:VEVENT
 UID:cand_90c51a8413aa4e44ada63e0a0401e8f6-occ_c667400c5ad640538d8a884d984
  68b54@thingstodoinyourcity
 DTSTAMP:20261125T205343Z
@@ -331,15 +329,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_ced027bd10414158883344f98c0
  ceb1b@thingstodoinyourcity
-DTSTAMP:20261127T023917Z
+DTSTAMP:20261203T003250Z
 DTSTART:20261113T162000Z
 DTEND:20270103T220000Z
 SUMMARY:Christmas at Kew
-DESCRIPTION:An illuminated after-dark light trail through Kew Gardens\, w
- ith installations set to music and festive food stops. New adults-only e
- venings on 3 and 9 December.\nPrice: £36\, children 4-15 £23\, under-4
- s free\; £1 booking fee\nhttps://www.kew.org/kew-gardens/whats-on/chris
- tmas
+DESCRIPTION:An illuminated after-dark trail through Kew Gardens with ligh
+ t installations\, music and festive food stops. Kew has added two adults
+ -only evenings\, on 3 and 9 December.\nPrice: £36\, children 4-15 £23\
+ , under-4s free\; £1 booking fee\nhttps://www.kew.org/kew-gardens/whats
+ -on/christmas
 LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
  TW9 3AE\, Kew\, London
 URL:https://www.kew.org/kew-gardens/whats-on/christmas
@@ -347,63 +345,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_9f7ff8f3bd034ffca96f50fe1be
  a564a@thingstodoinyourcity
-DTSTAMP:20261127T023917Z
+DTSTAMP:20261203T003250Z
 DTSTART:20261115T162000Z
 DTEND;VALUE=DATE:20270103
 SUMMARY:Christmas at Kew
-DESCRIPTION:An illuminated after-dark light trail through Kew Gardens\, w
- ith installations set to music and festive food stops. New adults-only e
- venings on 3 and 9 December.\nPrice: £36\, children 4-15 £23\, under-4
- s free\; £1 booking fee\nhttps://www.kew.org/kew-gardens/whats-on/chris
- tmas
-LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
- TW9 3AE\, Kew\, London
-URL:https://www.kew.org/kew-gardens/whats-on/christmas
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_65fc6d13ccfb488ca81b0217463
- cc95b@thingstodoinyourcity
-DTSTAMP:20261127T023917Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20270103
-SUMMARY:Christmas at Kew
-DESCRIPTION:An illuminated after-dark light trail through Kew Gardens\, w
- ith installations set to music and festive food stops. New adults-only e
- venings on 3 and 9 December.\nPrice: £36\, children 4-15 £23\, under-4
- s free\; £1 booking fee\nhttps://www.kew.org/kew-gardens/whats-on/chris
- tmas
-LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
- TW9 3AE\, Kew\, London
-URL:https://www.kew.org/kew-gardens/whats-on/christmas
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_45eef5424ca84c159d198d4a526
- 84ad8@thingstodoinyourcity
-DTSTAMP:20261127T023917Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20270103
-SUMMARY:Christmas at Kew
-DESCRIPTION:An illuminated after-dark light trail through Kew Gardens\, w
- ith installations set to music and festive food stops. New adults-only e
- venings on 3 and 9 December.\nPrice: £36\, children 4-15 £23\, under-4
- s free\; £1 booking fee\nhttps://www.kew.org/kew-gardens/whats-on/chris
- tmas
-LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
- TW9 3AE\, Kew\, London
-URL:https://www.kew.org/kew-gardens/whats-on/christmas
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_b3c3b0cf0d6a45adbf2cc3189df
- 5868e@thingstodoinyourcity
-DTSTAMP:20261127T023917Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20270103
-SUMMARY:Christmas at Kew
-DESCRIPTION:An illuminated after-dark light trail through Kew Gardens\, w
- ith installations set to music and festive food stops. New adults-only e
- venings on 3 and 9 December.\nPrice: £36\, children 4-15 £23\, under-4
- s free\; £1 booking fee\nhttps://www.kew.org/kew-gardens/whats-on/chris
- tmas
+DESCRIPTION:An illuminated after-dark trail through Kew Gardens with ligh
+ t installations\, music and festive food stops. Kew has added two adults
+ -only evenings\, on 3 and 9 December.\nPrice: £36\, children 4-15 £23\
+ , under-4s free\; £1 booking fee\nhttps://www.kew.org/kew-gardens/whats
+ -on/christmas
 LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
  TW9 3AE\, Kew\, London
 URL:https://www.kew.org/kew-gardens/whats-on/christmas
