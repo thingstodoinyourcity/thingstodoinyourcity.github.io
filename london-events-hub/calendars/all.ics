@@ -251,22 +251,6 @@ URL:https://www.saatchigallery.com/exhibition/conversations-with-stranger
  s
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_d3b34a3d3d7a48a68b6fa0695383604d-occ_43a410ab352e4a81b75c2de63ce
- d45a6@thingstodoinyourcity
-DTSTAMP:20261202T123135Z
-DTSTART:20261204T210000Z
-DTEND:20261204T221000Z
-SUMMARY:The Dirty Thirty - Best Of 2026
-DESCRIPTION:Best plays of 2026 return in a special end-of-year edition\, 
- performed against the clock in one hour. The audience decides the runnin
- g order through shouting and jumping.\nPrice: £12-£15\nhttps://www.ros
- emarybranchtheatre.co.uk/show/the-dirty-thirty---best-of-2026
-LOCATION:Rosemary Branch Theatre\, 2 Shepperton Road London\, N1 3DT\, Is
- lington\, London
-URL:https://www.rosemarybranchtheatre.co.uk/show/the-dirty-thirty---best-
- of-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:cand_d3b34a3d3d7a48a68b6fa0695383604d-occ_cd538fa063984ba8b6bc0d8179d
  2e66c@thingstodoinyourcity
 DTSTAMP:20261202T123135Z
@@ -433,14 +417,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_0b758994f8e649aab3ba9f3e2af1f38f-occ_33926bbb825849dbab8be320c61
  67322@thingstodoinyourcity
-DTSTAMP:20261121T035647Z
+DTSTAMP:20261204T203558Z
 DTSTART:20261013T090000Z
-DTEND;VALUE=DATE:20270411
+DTEND:20270411T170000Z
 SUMMARY:Hyundai Commission: Tarek Atoui
-DESCRIPTION:Atoui turns the Turbine Hall into a sonic landscape of ancien
- t instruments and electronics. Visitors can sit or lie on stones that vi
- brate with sound.\nPrice: Free\nhttps://www.tate.org.uk/whats-on/tate-mo
- dern/tarek-atoui
+DESCRIPTION:Bamboo pipes\, shengs\, Korean drums and 30-metre textiles fi
+ ll the Turbine Hall. Visitors can sit on stones that vibrate with sound.
+ \nPrice: Free\nhttps://www.tate.org.uk/whats-on/tate-modern/tarek-atoui
 LOCATION:Tate Modern\, London SE1 9TG\, Bankside\, London
 URL:https://www.tate.org.uk/whats-on/tate-modern/tarek-atoui
 END:VEVENT
