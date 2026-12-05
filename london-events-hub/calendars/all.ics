@@ -236,21 +236,6 @@ LOCATION:Lewis Cubitt Square\, Lewis Cubitt Square\, King's Cross\, N1C 4
  DR\, King's Cross\, London
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_bba10de7ec9c4d688d7f04f1277b1b95-occ_17911107a0b34a2fa40d3e45e7f
- 3d3bb@thingstodoinyourcity
-DTSTAMP:20261202T131654Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20270116
-SUMMARY:Conversations with Strangers
-DESCRIPTION:Visitors pick up a bat and play with a stranger on specially 
- designed sculptural ping pong tables. A personal neon installation by Ch
- arlotte Colbert honours her children.\nPrice: Free\; no booking needed\n
- https://www.saatchigallery.com/exhibition/conversations-with-strangers
-LOCATION:Saatchi Gallery\, Chelsea\, London
-URL:https://www.saatchigallery.com/exhibition/conversations-with-stranger
- s
-END:VEVENT
-BEGIN:VEVENT
 UID:cand_d3b34a3d3d7a48a68b6fa0695383604d-occ_cd538fa063984ba8b6bc0d8179d
  2e66c@thingstodoinyourcity
 DTSTAMP:20261202T123135Z
@@ -632,6 +617,21 @@ UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_336f004345394b9f94178fb9fe1
  cbb03@thingstodoinyourcity
 DTSTAMP:20261203T114624Z
 DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20270103
+SUMMARY:Christmas at Kew
+DESCRIPTION:Light installations set to music wind past Kew's glasshouses 
+ and landscapes. Adults-only evenings are added on 3 and 9 December.\nPri
+ ce: £36\, children 4-15 £23\, under-4s free\; £1 booking fee\nhttps:/
+ /www.kew.org/kew-gardens/whats-on/christmas
+LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
+ TW9 3AE\, Kew\, London
+URL:https://www.kew.org/kew-gardens/whats-on/christmas
+END:VEVENT
+BEGIN:VEVENT
+UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_119526fd7e4246a7aedc4ada165
+ 3dbe1@thingstodoinyourcity
+DTSTAMP:20261203T114624Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20270103
 SUMMARY:Christmas at Kew
 DESCRIPTION:Light installations set to music wind past Kew's glasshouses 
