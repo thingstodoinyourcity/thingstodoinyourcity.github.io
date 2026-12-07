@@ -56,45 +56,6 @@ LOCATION:V&A South Kensington\, Cromwell Road\, London SW7 2RL\, South Ke
 URL:https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_6e0636dc667a4c91a2d001f0ab64c86d-occ_973626cc6b534ccdbe15f8d0eed
- b4857@thingstodoinyourcity
-DTSTAMP:20261126T235655Z
-DTSTART:20261128T100000Z
-DTEND:20270103T173000Z
-SUMMARY:The Gingerbread City
-DESCRIPTION:Architects\, engineers and designers build a whole city from 
- gingerbread\, candy and icing for its tenth year. Timed tickets must be 
- booked ahead.\nPrice: £13.50\; children 3-12 £8.50\; under-3s free
-LOCATION:Space House\, Space House\, 1 Kemble Street\, WC2B 4AN\, Holborn
- \, London
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_6e0636dc667a4c91a2d001f0ab64c86d-occ_c1e8ac27339c49e181163da3856
- 55ac2@thingstodoinyourcity
-DTSTAMP:20261126T235655Z
-DTSTART:20261130T100000Z
-DTEND;VALUE=DATE:20270103
-SUMMARY:The Gingerbread City
-DESCRIPTION:Architects\, engineers and designers build a whole city from 
- gingerbread\, candy and icing for its tenth year. Timed tickets must be 
- booked ahead.\nPrice: £13.50\; children 3-12 £8.50\; under-3s free
-LOCATION:Space House\, Space House\, 1 Kemble Street\, WC2B 4AN\, Holborn
- \, London
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_6e0636dc667a4c91a2d001f0ab64c86d-occ_53ac2d55c7e84e57a93c420a4d3
- 04863@thingstodoinyourcity
-DTSTAMP:20261126T235655Z
-DTSTART:20261201T100000Z
-DTEND;VALUE=DATE:20270103
-SUMMARY:The Gingerbread City
-DESCRIPTION:Architects\, engineers and designers build a whole city from 
- gingerbread\, candy and icing for its tenth year. Timed tickets must be 
- booked ahead.\nPrice: £13.50\; children 3-12 £8.50\; under-3s free
-LOCATION:Space House\, Space House\, 1 Kemble Street\, WC2B 4AN\, Holborn
- \, London
-END:VEVENT
-BEGIN:VEVENT
 UID:cand_b47fea48810c49398731cc6d2a712406-occ_bfaa16b8e76245faa7a49da240e
  69460@thingstodoinyourcity
 DTSTAMP:20261128T171113Z
@@ -156,7 +117,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_7a5df9027aa944beab5096abc131edce-occ_ed91d57c809248e09246812a333
  6adad@thingstodoinyourcity
-DTSTAMP:20261206T160551Z
+DTSTAMP:20261207T074845Z
 DTSTART:20261118T110000Z
 DTEND:20270103T210000Z
 SUMMARY:The Queen's House Ice Rink
@@ -318,6 +279,21 @@ URL:https://www.serpentinegalleries.org/whats-on/justin-caguiat-change-ri
  nging
 END:VEVENT
 BEGIN:VEVENT
+UID:cand_dd8da2bd4158412db440934974a6fdad-occ_87357567a7cb4d67837c3412fac
+ 12881@thingstodoinyourcity
+DTSTAMP:20261111T135459Z
+DTSTART;VALUE=DATE:20261212
+SUMMARY:Princess May Carboot Sale
+DESCRIPTION:Around 50 indoor and outdoor stalls offer second-hand goods a
+ nd vintage finds. Toilets and refreshments are on site\, and sellers can
+  walk in without booking.\nPrice: £5 for early birds from 7.30am\; £1 
+ from 9am to 2pm\nhttps://www.londoncarboot.com/venues/princess-may-schoo
+ l/
+LOCATION:Princess May School\, Princess May School\, Barretts Grove\, Sto
+ ke Newington\, London\, Hackney\, N16 8DF\, Hackney\, London
+URL:https://www.londoncarboot.com/venues/princess-may-school/
+END:VEVENT
+BEGIN:VEVENT
 UID:cand_90c51a8413aa4e44ada63e0a0401e8f6-occ_c667400c5ad640538d8a884d984
  68b54@thingstodoinyourcity
 DTSTAMP:20261125T205343Z
@@ -331,6 +307,21 @@ LOCATION:Various Venues\, Ciné Lumière Institut Français 17 Queensberr
  y Place London SW7 2DT\, South Kensington\, London
 URL:https://www.institut-francais.org.uk/festivals-and-series/french-film
  -festival-london/
+END:VEVENT
+BEGIN:VEVENT
+UID:cand_9611d2047ba54ee2ab5a52f4acd75278-occ_3dd7035b1d3f4e73a5a7e05df81
+ 76666@thingstodoinyourcity
+DTSTAMP:20261202T033324Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:Tottenham Car Boot Sale
+DESCRIPTION:A Thursday morning car boot sale with up to 70 sellers on the
+  car park of Tottenham Community Sports Centre\, running since 1995.\nPr
+ ice: Free\nhttps://www.countrysidepromotions.co.uk/car-boots/tottenham-c
+ ar-boot
+LOCATION:Tottenham Community Sports Centre\, Tottenham Community Sports C
+ entre\, 701-703 High Road\, Haringey\, N17 8AD\, Haringey\, Greater Lond
+ on\, London
+URL:https://www.countrysidepromotions.co.uk/car-boots/tottenham-car-boot
 END:VEVENT
 BEGIN:VEVENT
 UID:cand_8ae1fede9bc442509c9f09838e045445-occ_466662f1ddb94c11a1611167709
@@ -410,14 +401,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_ced027bd10414158883344f98c0
  ceb1b@thingstodoinyourcity
-DTSTAMP:20261203T114624Z
+DTSTAMP:20261207T072259Z
 DTSTART:20261113T162000Z
 DTEND:20270103T220000Z
 SUMMARY:Christmas at Kew
-DESCRIPTION:Light installations set to music wind past Kew's glasshouses 
- and landscapes. Adults-only evenings are added on 3 and 9 December.\nPri
- ce: £36\, children 4-15 £23\, under-4s free\; £1 booking fee\nhttps:/
- /www.kew.org/kew-gardens/whats-on/christmas
+DESCRIPTION:Christmas at Kew turns the Royal Botanic Gardens into an illu
+ minated after-dark trail of light installations set to music. Adults-onl
+ y evenings are added on 3 and 9 December.\nPrice: £36\, children 4-15 
+ £23\, under-4s free\; £1 booking fee\nhttps://www.kew.org/kew-gardens/
+ whats-on/christmas
 LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
  TW9 3AE\, Kew\, London
 URL:https://www.kew.org/kew-gardens/whats-on/christmas
@@ -425,59 +417,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_9f7ff8f3bd034ffca96f50fe1be
  a564a@thingstodoinyourcity
-DTSTAMP:20261203T114624Z
+DTSTAMP:20261207T072259Z
 DTSTART:20261115T162000Z
 DTEND;VALUE=DATE:20270103
 SUMMARY:Christmas at Kew
-DESCRIPTION:Light installations set to music wind past Kew's glasshouses 
- and landscapes. Adults-only evenings are added on 3 and 9 December.\nPri
- ce: £36\, children 4-15 £23\, under-4s free\; £1 booking fee\nhttps:/
- /www.kew.org/kew-gardens/whats-on/christmas
-LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
- TW9 3AE\, Kew\, London
-URL:https://www.kew.org/kew-gardens/whats-on/christmas
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_336f004345394b9f94178fb9fe1
- cbb03@thingstodoinyourcity
-DTSTAMP:20261203T114624Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20270103
-SUMMARY:Christmas at Kew
-DESCRIPTION:Light installations set to music wind past Kew's glasshouses 
- and landscapes. Adults-only evenings are added on 3 and 9 December.\nPri
- ce: £36\, children 4-15 £23\, under-4s free\; £1 booking fee\nhttps:/
- /www.kew.org/kew-gardens/whats-on/christmas
-LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
- TW9 3AE\, Kew\, London
-URL:https://www.kew.org/kew-gardens/whats-on/christmas
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_1809e2022db849aa85776b7c53e
- 2c3b4@thingstodoinyourcity
-DTSTAMP:20261203T114624Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20270103
-SUMMARY:Christmas at Kew
-DESCRIPTION:Light installations set to music wind past Kew's glasshouses 
- and landscapes. Adults-only evenings are added on 3 and 9 December.\nPri
- ce: £36\, children 4-15 £23\, under-4s free\; £1 booking fee\nhttps:/
- /www.kew.org/kew-gardens/whats-on/christmas
-LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
- TW9 3AE\, Kew\, London
-URL:https://www.kew.org/kew-gardens/whats-on/christmas
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_119526fd7e4246a7aedc4ada165
- 3dbe1@thingstodoinyourcity
-DTSTAMP:20261203T114624Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20270103
-SUMMARY:Christmas at Kew
-DESCRIPTION:Light installations set to music wind past Kew's glasshouses 
- and landscapes. Adults-only evenings are added on 3 and 9 December.\nPri
- ce: £36\, children 4-15 £23\, under-4s free\; £1 booking fee\nhttps:/
- /www.kew.org/kew-gardens/whats-on/christmas
+DESCRIPTION:Christmas at Kew turns the Royal Botanic Gardens into an illu
+ minated after-dark trail of light installations set to music. Adults-onl
+ y evenings are added on 3 and 9 December.\nPrice: £36\, children 4-15 
+ £23\, under-4s free\; £1 booking fee\nhttps://www.kew.org/kew-gardens/
+ whats-on/christmas
 LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
  TW9 3AE\, Kew\, London
 URL:https://www.kew.org/kew-gardens/whats-on/christmas
@@ -485,15 +433,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_1524851953cb4daea363b3e9fac282a7-occ_1d4a3ea3bed24404acea9ad2bcb
  0dc6b@thingstodoinyourcity
-DTSTAMP:20261205T055621Z
+DTSTAMP:20261207T073104Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20270103
 SUMMARY:Glide at Battersea Power Station
-DESCRIPTION:Three interconnected rinks and a 200-metre skate trail overlo
- ok the Thames. Penguin skate aids\, festive food and vintage fairground 
- rides add to the fun.\nPrice: Adults £19.38-£22.80\, children £11.98-
- £14.82\nhttps://batterseapowerstation.co.uk/events/glide-at-battersea-p
- ower-station
+DESCRIPTION:Three interconnecting rinks and a 200-metre skate trail offer
+  views of the River Thames. Penguin skate aids\, festive food and vintag
+ e fairground rides add to the fun.\nPrice: Adults £19.38-£22.80\, chil
+ dren £11.98-£14.82\nhttps://batterseapowerstation.co.uk/events/glide-a
+ t-battersea-power-station
 LOCATION:Battersea Power Station\, Circus Road West\, London\, Battersea\
  , London
 URL:https://batterseapowerstation.co.uk/events/glide-at-battersea-power-s
