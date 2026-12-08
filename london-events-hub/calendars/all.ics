@@ -40,22 +40,6 @@ URL:https://heathcoteandstar.co.uk/whats-on/%f0%9f%8e%84-the-big-fat-chri
  stmas-quiz-with-brass-band-%f0%9f%8e%84
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_80983a4c2ea94263959350557bbdef30-occ_49e36ee1a6d14ea590f07ce2cf0
- 963eb@thingstodoinyourcity
-DTSTAMP:20261207T204158Z
-DTSTART:20261208T120000Z
-DTEND:20261208T200000Z
-SUMMARY:Makers’ Market: Somerset House Community
-DESCRIPTION:Independent artists\, designers and makers gather for a festi
- ve market of stalls. Expect live music from 6pm\, plus mulled cider or h
- ot chocolate from the café bar team.\nPrice: Free\nhttps://www.somerset
- house.org.uk/whats-on/makers-market-somerset-house-community
-LOCATION:Lancaster Rooms\, Somerset House\, Somerset House\, Strand\, Lon
- don WC2R 1LA\, Strand\, London
-URL:https://www.somersethouse.org.uk/whats-on/makers-market-somerset-hous
- e-community
-END:VEVENT
-BEGIN:VEVENT
 UID:cand_3a3cbf72b6cd42e0a47ee4c3f5715d6a-occ_2f7571d208d84f878fab323007d
  988cf@thingstodoinyourcity
 DTSTAMP:20261207T205124Z
@@ -645,6 +629,22 @@ UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_9f7ff8f3bd034ffca96f50fe1be
  a564a@thingstodoinyourcity
 DTSTAMP:20261207T072259Z
 DTSTART:20261115T162000Z
+DTEND;VALUE=DATE:20270103
+SUMMARY:Christmas at Kew
+DESCRIPTION:Christmas at Kew turns the Royal Botanic Gardens into an illu
+ minated after-dark trail of light installations set to music. Adults-onl
+ y evenings are added on 3 and 9 December.\nPrice: £36\, children 4-15 
+ £23\, under-4s free\; £1 booking fee\nhttps://www.kew.org/kew-gardens/
+ whats-on/christmas
+LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
+ TW9 3AE\, Kew\, London
+URL:https://www.kew.org/kew-gardens/whats-on/christmas
+END:VEVENT
+BEGIN:VEVENT
+UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_7daf607fab5e43b3927c382ffcb
+ bc50a@thingstodoinyourcity
+DTSTAMP:20261207T072259Z
+DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20270103
 SUMMARY:Christmas at Kew
 DESCRIPTION:Christmas at Kew turns the Royal Botanic Gardens into an illu
