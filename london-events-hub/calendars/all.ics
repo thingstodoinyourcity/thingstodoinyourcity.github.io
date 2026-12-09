@@ -8,38 +8,6 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
-UID:cand_e159957d1f2f43b0a24d30622dc3ebd0-occ_268a8ef178fc4344af1d6f0983a
- afc19@thingstodoinyourcity
-DTSTAMP:20261209T045418Z
-DTSTART:20261209T183000Z
-DTEND:20261209T213000Z
-SUMMARY:An Evening of Cheese
-DESCRIPTION:A ticketed evening of cheese shopping at Borough Market\, wit
- h tastings of UK and European cheeses\, Christmas cheeseboard advice\, a
- nd the Monger Games hosted by George Egg.\nPrice: £6 + £0.48 booking f
- ee\nhttps://boroughmarket.org.uk/events/an-evening-of-cheese
-LOCATION:Borough Market\, 8 Southwark Street\, London\, SE1 1TL\, London 
- Bridge\, London
-URL:https://boroughmarket.org.uk/events/an-evening-of-cheese
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_686b43f12e8b4a568a42dfe525b57d85-occ_13ae11195a114562bf5259ef268
- 4da6b@thingstodoinyourcity
-DTSTAMP:20261207T204528Z
-DTSTART:20261209T193000Z
-DTEND:20261209T223000Z
-SUMMARY:The Big Fat Christmas Quiz with Brass Band
-DESCRIPTION:A Christmas pub quiz for teams of over-18s\, with a live musi
- c round from a brass band\, carols before and after\, picture rounds and
-  a bonus point for each Christmas jumper.\nPrice: £2pp\nhttps://heathco
- teandstar.co.uk/whats-on/%f0%9f%8e%84-the-big-fat-christmas-quiz-with-br
- ass-band-%f0%9f%8e%84
-LOCATION:Heathcote & Star\, 344 Grove Green Road\, London E11 4EA\, Leyto
- nstone\, London
-URL:https://heathcoteandstar.co.uk/whats-on/%f0%9f%8e%84-the-big-fat-chri
- stmas-quiz-with-brass-band-%f0%9f%8e%84
-END:VEVENT
-BEGIN:VEVENT
 UID:cand_54c472ad94414ce799a9a24b9882a360-occ_95cf894e70dc4b30921f740b05d
  b8221@thingstodoinyourcity
 DTSTAMP:20261207T222319Z
@@ -328,14 +296,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_06ea4f07e930407885f882d83df652d8-occ_92247092a66944c3967a7915c65
  9ea5f@thingstodoinyourcity
-DTSTAMP:20261209T064545Z
+DTSTAMP:20261209T213218Z
 DTSTART:20261212T110000Z
 DTEND:20261212T170000Z
 SUMMARY:Urban Makers Christmas Market
-DESCRIPTION:Over 200 independent designer makers trade across two weekend
- s\, each day with a new line-up. Urban Makers Feast serves food\, coffee
-  and mulled wine.\nPrice: Free\nhttps://urbanmakers.co.uk/christmas-mark
- et-mile-end-ecology-pavilion
+DESCRIPTION:About 50 designer-makers a day\, a new line-up each day\, sel
+ l gifts\, homewares\, jewellery and art beside Mile End Park's reed beds
+ \, with food and drink at the Urban Makers Feast.\nPrice: Free\nhttps://
+ urbanmakers.co.uk/christmas-market-mile-end-ecology-pavilion
 LOCATION:The Ecology Pavilion\, 125 Grove Road\, London E3 5RP\, Mile End
   Park\, London
 URL:https://urbanmakers.co.uk/christmas-market-mile-end-ecology-pavilion
@@ -343,14 +311,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_06ea4f07e930407885f882d83df652d8-occ_5a5d421260ae4cb48c05486eee6
  2ebb5@thingstodoinyourcity
-DTSTAMP:20261209T064545Z
+DTSTAMP:20261209T213218Z
 DTSTART:20261213T110000Z
 DTEND:20261213T170000Z
 SUMMARY:Urban Makers Christmas Market
-DESCRIPTION:Over 200 independent designer makers trade across two weekend
- s\, each day with a new line-up. Urban Makers Feast serves food\, coffee
-  and mulled wine.\nPrice: Free\nhttps://urbanmakers.co.uk/christmas-mark
- et-mile-end-ecology-pavilion
+DESCRIPTION:About 50 designer-makers a day\, a new line-up each day\, sel
+ l gifts\, homewares\, jewellery and art beside Mile End Park's reed beds
+ \, with food and drink at the Urban Makers Feast.\nPrice: Free\nhttps://
+ urbanmakers.co.uk/christmas-market-mile-end-ecology-pavilion
 LOCATION:The Ecology Pavilion\, 125 Grove Road\, London E3 5RP\, Mile End
   Park\, London
 URL:https://urbanmakers.co.uk/christmas-market-mile-end-ecology-pavilion
@@ -678,6 +646,21 @@ UID:cand_3f77c6fa31534e8282e363db036c1d6c-occ_e36d58aaedb04eff9b9f81b2f14
  c4f21@thingstodoinyourcity
 DTSTAMP:20261126T222543Z
 DTSTART:20261105T150000Z
+DTEND:20261221T210000Z
+SUMMARY:The Ever After Garden
+DESCRIPTION:Over 30\,000 illuminated white roses light up Duke of York Sq
+ uare for the festive season. Anyone can dedicate a rose to a loved one\,
+  supporting The Royal Marsden Cancer Charity.\nPrice: Free\nhttps://www.
+ royalmarsden.org/ever-after-garden
+LOCATION:Duke of York Square\, Duke of York Square\, Chelsea\, London SW3
+  4LY\, Chelsea\, London
+URL:https://www.royalmarsden.org/ever-after-garden
+END:VEVENT
+BEGIN:VEVENT
+UID:cand_3f77c6fa31534e8282e363db036c1d6c-occ_505e93507fc644b28a6d77cb8de
+ a6bdc@thingstodoinyourcity
+DTSTAMP:20261126T222543Z
+DTSTART;VALUE=DATE:20261209
 DTEND:20261221T210000Z
 SUMMARY:The Ever After Garden
 DESCRIPTION:Over 30\,000 illuminated white roses light up Duke of York Sq
