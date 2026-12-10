@@ -56,7 +56,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_ba6a55ca4bae4de8b141d7d0d435c5fd-occ_775f4f099e504587be5e02021d3
  65de1@thingstodoinyourcity
-DTSTAMP:20261209T220253Z
+DTSTAMP:20261210T231649Z
 DTSTART:20261213T150000Z
 DTEND:20261213T200000Z
 SUMMARY:Darklands Market
@@ -110,7 +110,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_f405fd2d81604946bd60fa23568a6c79-occ_dd3c0d1733394eada4d0328b3e3
  12150@thingstodoinyourcity
-DTSTAMP:20261209T223424Z
+DTSTAMP:20261210T231059Z
 DTSTART:20261212T193000Z
 DTEND:20261213T020000Z
 SUMMARY:London Social Night – Salsa Edition
@@ -183,22 +183,6 @@ DESCRIPTION:Up to 100 independent makers\, designers and vintage traders
 LOCATION:Corner Corner\, Corner Corner\, Canada Water\, London\, SE16 7LL
  \, United Kingdom\, Canada Water\, London
 URL:https://www.thecraftandflea.com/pages/events-2
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_54c472ad94414ce799a9a24b9882a360-occ_95cf894e70dc4b30921f740b05d
- b8221@thingstodoinyourcity
-DTSTAMP:20261207T222319Z
-DTSTART:20261210T180000Z
-DTEND:20261210T210000Z
-SUMMARY:Carols & Curling at Barge East
-DESCRIPTION:Professional singers perform Christmas classics by the canal\
- , with festive food\, drinks and ice-free curling. No ticket is needed\,
-  so just turn up and enjoy.\nPrice: Free\nhttps://www.queenelizabetholym
- picpark.co.uk/festival/winter-adventure-2026/carols-curling-barge-east
-LOCATION:Barge East\, Sweetwater Mooring\, 98 White Post Lane\, Hackney W
- ick\, London\, Hackney Wick\, London
-URL:https://www.queenelizabetholympicpark.co.uk/festival/winter-adventure
- -2026/carols-curling-barge-east
 END:VEVENT
 BEGIN:VEVENT
 UID:cand_041ca1ced8f34b589a8fe4a0019e072c-occ_b2ec232b73a34f0e89642f11012
@@ -765,6 +749,21 @@ UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_c34aa6f66e354a6c8a4e3be8261
 DTSTAMP:20261209T134134Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20270110
+SUMMARY:Christmas at Kew
+DESCRIPTION:A light trail through the botanical gardens\, with music and 
+ new light displays. The gardens are lit in vibrant hues along its route.
+ \nPrice: £36\, children 4-15 £23\, under-4s free\; £1 booking fee\nht
+ tps://www.kew.org/kew-gardens/whats-on/christmas
+LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
+ TW9 3AE\, Kew\, London
+URL:https://www.kew.org/kew-gardens/whats-on/christmas
+END:VEVENT
+BEGIN:VEVENT
+UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_d6edf2952086459a81a645c6851
+ 4c583@thingstodoinyourcity
+DTSTAMP:20261209T134134Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20270103
 SUMMARY:Christmas at Kew
 DESCRIPTION:A light trail through the botanical gardens\, with music and 
  new light displays. The gardens are lit in vibrant hues along its route.
