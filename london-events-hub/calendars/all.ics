@@ -69,19 +69,6 @@ LOCATION:The Space Theatre\, 269 Westferry Road\, London E14 3RS\, Isle o
 URL:https://space.org.uk/event/darklands-market
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_9989fed27c024c4e9a17169ce255e268-occ_b0efcf06d592488397569cdd039
- cdb5b@thingstodoinyourcity
-DTSTAMP:20261211T040943Z
-DTSTART:20261211T170000Z
-DTEND:20261211T210000Z
-SUMMARY:Angel Christmas Fair
-DESCRIPTION:Emerging and established artists and designers exhibit painti
- ng\, photography\, ceramics and jewellery. Visitors can enjoy mulled win
- e and buy direct from the artists.\nPrice: Free
-LOCATION:Candid Arts Centre\, 3 Torrens Street\, Islington\, London EC1V 
- 1NQ\, United Kingdom\, Angel\, London
-END:VEVENT
-BEGIN:VEVENT
 UID:cand_9989fed27c024c4e9a17169ce255e268-occ_957f62655a214a089bd3199001a
  15891@thingstodoinyourcity
 DTSTAMP:20261211T040943Z
@@ -253,6 +240,22 @@ UID:cand_cc6e72ffa68a4d03b57c85606f5eb663-occ_63125b051c274e43a57bf079510
  90534@thingstodoinyourcity
 DTSTAMP:20261202T114533Z
 DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20270117
+SUMMARY:Freddie Mercury: Splendid Things
+DESCRIPTION:Eight looks from Freddie Mercury's wardrobe are shown on a fr
+ ee trail across six stops in the museum's galleries\, marking his 80th a
+ nniversary year. Seven of the pieces are on loan from Mary Austin\, his 
+ former fiancée.\nPrice: Free\; no booking needed\nhttps://www.vam.ac.uk
+ /exhibitions/freddie-mercury-splendid-things
+LOCATION:V&A South Kensington\, Cromwell Road\, London SW7 2RL\, South Ke
+ nsington\, London
+URL:https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things
+END:VEVENT
+BEGIN:VEVENT
+UID:cand_cc6e72ffa68a4d03b57c85606f5eb663-occ_1a4c885d09ff49cea7b7d2de658
+ 1ea75@thingstodoinyourcity
+DTSTAMP:20261202T114533Z
+DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270117
 SUMMARY:Freddie Mercury: Splendid Things
 DESCRIPTION:Eight looks from Freddie Mercury's wardrobe are shown on a fr
