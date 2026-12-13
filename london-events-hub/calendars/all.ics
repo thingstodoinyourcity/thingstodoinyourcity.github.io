@@ -41,19 +41,6 @@ LOCATION:Unlocked Shoreditch\, 118 Curtain Road\, London EC2A 3PJ\, Shore
 URL:https://www.facebook.com/events/1874804263778580
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_d91695cefc984256bb4b44ce9e237bc5-occ_9aae9c9422594b7e9aecd6bdd0d
- db09f@thingstodoinyourcity
-DTSTAMP:20261209T224439Z
-DTSTART:20261213T120000Z
-DTEND:20261213T140000Z
-SUMMARY:Christmas Hyde Park Sausage Walk
-DESCRIPTION:Hundreds of dachshunds and their owners join a festive group 
- walk in Hyde Park. Dogs can wear their best Christmas outfit for a Best 
- Dressed competition.\nPrice: Free
-LOCATION:Physical Energy statue\, Physical Energy\, Kensington Gardens\, 
- London W2\, Kensington Gardens\, London
-END:VEVENT
-BEGIN:VEVENT
 UID:cand_ba6a55ca4bae4de8b141d7d0d435c5fd-occ_775f4f099e504587be5e02021d3
  65de1@thingstodoinyourcity
 DTSTAMP:20261212T064400Z
@@ -310,7 +297,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_06ea4f07e930407885f882d83df652d8-occ_6fa935e78a0046358bd5e6b3547
  1c674@thingstodoinyourcity
-DTSTAMP:20261209T213218Z
+DTSTAMP:20261213T123407Z
 DTSTART:20261212T110000Z
 DTEND;VALUE=DATE:20261213
 SUMMARY:Urban Makers Christmas Market
@@ -318,14 +305,14 @@ DESCRIPTION:About 50 designer-makers a day\, a new line-up each day\, sel
  l gifts\, homewares\, jewellery and art beside Mile End Park's reed beds
  \, with food and drink at the Urban Makers Feast.\nPrice: Free\nhttps://
  urbanmakers.co.uk/christmas-market-mile-end-ecology-pavilion
-LOCATION:The Ecology Pavilion\, 125 Grove Road\, London E3 5RP\, Mile End
-  Park\, London
+LOCATION:Ecology Pavilion\, 125 Grove Road\, London E3 5RP\, Mile End\, L
+ ondon
 URL:https://urbanmakers.co.uk/christmas-market-mile-end-ecology-pavilion
 END:VEVENT
 BEGIN:VEVENT
 UID:cand_06ea4f07e930407885f882d83df652d8-occ_5a5d421260ae4cb48c05486eee6
  2ebb5@thingstodoinyourcity
-DTSTAMP:20261209T213218Z
+DTSTAMP:20261213T123407Z
 DTSTART:20261213T110000Z
 DTEND:20261213T170000Z
 SUMMARY:Urban Makers Christmas Market
@@ -333,8 +320,8 @@ DESCRIPTION:About 50 designer-makers a day\, a new line-up each day\, sel
  l gifts\, homewares\, jewellery and art beside Mile End Park's reed beds
  \, with food and drink at the Urban Makers Feast.\nPrice: Free\nhttps://
  urbanmakers.co.uk/christmas-market-mile-end-ecology-pavilion
-LOCATION:The Ecology Pavilion\, 125 Grove Road\, London E3 5RP\, Mile End
-  Park\, London
+LOCATION:Ecology Pavilion\, 125 Grove Road\, London E3 5RP\, Mile End\, L
+ ondon
 URL:https://urbanmakers.co.uk/christmas-market-mile-end-ecology-pavilion
 END:VEVENT
 BEGIN:VEVENT
@@ -475,7 +462,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_8ae1fede9bc442509c9f09838e045445-occ_78402befca674a4faad0f67c470
  4168d@thingstodoinyourcity
-DTSTAMP:20261213T073031Z
+DTSTAMP:20261213T123841Z
 DTSTART:20261102T110000Z
 DTEND:20270104T220000Z
 SUMMARY:Southbank Centre Winter Market
@@ -490,7 +477,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_8ae1fede9bc442509c9f09838e045445-occ_f466128184fd4a25aff837531f0
  a36f2@thingstodoinyourcity
-DTSTAMP:20261213T073031Z
+DTSTAMP:20261213T123841Z
 DTSTART:20261102T110000Z
 DTEND:20270104T220000Z
 SUMMARY:Southbank Centre Winter Market
@@ -505,7 +492,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_8ae1fede9bc442509c9f09838e045445-occ_f6514cd1d2ae40ecbe427482227
  c2fc9@thingstodoinyourcity
-DTSTAMP:20261213T073031Z
+DTSTAMP:20261213T123841Z
 DTSTART:20261102T110000Z
 DTEND:20270103T220000Z
 SUMMARY:Southbank Centre Winter Market
@@ -520,7 +507,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_8ae1fede9bc442509c9f09838e045445-occ_54c7d912a5f54b1badb024f83cc
  8cbbe@thingstodoinyourcity
-DTSTAMP:20261213T073031Z
+DTSTAMP:20261213T123841Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20270103
 SUMMARY:Southbank Centre Winter Market
@@ -535,7 +522,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_8ae1fede9bc442509c9f09838e045445-occ_5bc08269957043049b317c2199e
  56082@thingstodoinyourcity
-DTSTAMP:20261213T073031Z
+DTSTAMP:20261213T123841Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20270103
 SUMMARY:Southbank Centre Winter Market
@@ -548,31 +535,17 @@ LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
 URL:https://www.southbankcentre.co.uk/activity/winter-market/
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_8ae1fede9bc442509c9f09838e045445-occ_40272dcd0b4744c0988cb880480
- c9fab@thingstodoinyourcity
-DTSTAMP:20261213T073031Z
-DTSTART:20261213T110000Z
-DTEND;VALUE=DATE:20270104
-SUMMARY:Southbank Centre Winter Market
-DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
-  traders. Huts serve mulled wine\, churros and raclette\, with a riversi
- de fire pit.\nPrice: Free entry\nhttps://www.southbankcentre.co.uk/activ
- ity/winter-market/
-LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
- on\, South Bank\, London
-URL:https://www.southbankcentre.co.uk/activity/winter-market/
-END:VEVENT
-BEGIN:VEVENT
 UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_ced027bd10414158883344f98c0
  ceb1b@thingstodoinyourcity
-DTSTAMP:20261212T220955Z
+DTSTAMP:20261213T121856Z
 DTSTART:20261113T162000Z
 DTEND:20270103T220000Z
 SUMMARY:Christmas at Kew
-DESCRIPTION:The iconic Christmas lights trail welcomes visitors into a bo
- tanical world of light and music. Kew Gardens is lit in vibrant hues by 
- new light displays.\nPrice: £36\, children 4-15 £23\, under-4s free\; 
- £1 booking fee\nhttps://www.kew.org/kew-gardens/whats-on/christmas
+DESCRIPTION:The trail welcomes visitors into a stunning botanical world f
+ illed with light and music. Kew Gardens is lit in vibrant hues by an arr
+ ay of new light displays.\nPrice: £36\, children 4-15 £23\, under-4s f
+ ree\; £1 booking fee\nhttps://www.kew.org/kew-gardens/whats-on/christma
+ s
 LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
  TW9 3AE\, Kew\, London
 URL:https://www.kew.org/kew-gardens/whats-on/christmas
@@ -580,14 +553,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_9f7ff8f3bd034ffca96f50fe1be
  a564a@thingstodoinyourcity
-DTSTAMP:20261212T220955Z
+DTSTAMP:20261213T121856Z
 DTSTART:20261115T162000Z
 DTEND;VALUE=DATE:20270103
 SUMMARY:Christmas at Kew
-DESCRIPTION:The iconic Christmas lights trail welcomes visitors into a bo
- tanical world of light and music. Kew Gardens is lit in vibrant hues by 
- new light displays.\nPrice: £36\, children 4-15 £23\, under-4s free\; 
- £1 booking fee\nhttps://www.kew.org/kew-gardens/whats-on/christmas
+DESCRIPTION:The trail welcomes visitors into a stunning botanical world f
+ illed with light and music. Kew Gardens is lit in vibrant hues by an arr
+ ay of new light displays.\nPrice: £36\, children 4-15 £23\, under-4s f
+ ree\; £1 booking fee\nhttps://www.kew.org/kew-gardens/whats-on/christma
+ s
 LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
  TW9 3AE\, Kew\, London
 URL:https://www.kew.org/kew-gardens/whats-on/christmas
@@ -595,29 +569,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_c34aa6f66e354a6c8a4e3be8261
  02f8a@thingstodoinyourcity
-DTSTAMP:20261212T220955Z
-DTSTART;VALUE=DATE:20261212
+DTSTAMP:20261213T121856Z
+DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20270110
 SUMMARY:Christmas at Kew
-DESCRIPTION:The iconic Christmas lights trail welcomes visitors into a bo
- tanical world of light and music. Kew Gardens is lit in vibrant hues by 
- new light displays.\nPrice: £36\, children 4-15 £23\, under-4s free\; 
- £1 booking fee\nhttps://www.kew.org/kew-gardens/whats-on/christmas
-LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
- TW9 3AE\, Kew\, London
-URL:https://www.kew.org/kew-gardens/whats-on/christmas
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_575d430da50a48dfa50051e79a3
- 7526d@thingstodoinyourcity
-DTSTAMP:20261212T220955Z
-DTSTART:20261213T162000Z
-DTEND;VALUE=DATE:20270103
-SUMMARY:Christmas at Kew
-DESCRIPTION:The iconic Christmas lights trail welcomes visitors into a bo
- tanical world of light and music. Kew Gardens is lit in vibrant hues by 
- new light displays.\nPrice: £36\, children 4-15 £23\, under-4s free\; 
- £1 booking fee\nhttps://www.kew.org/kew-gardens/whats-on/christmas
+DESCRIPTION:The trail welcomes visitors into a stunning botanical world f
+ illed with light and music. Kew Gardens is lit in vibrant hues by an arr
+ ay of new light displays.\nPrice: £36\, children 4-15 £23\, under-4s f
+ ree\; £1 booking fee\nhttps://www.kew.org/kew-gardens/whats-on/christma
+ s
 LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
  TW9 3AE\, Kew\, London
 URL:https://www.kew.org/kew-gardens/whats-on/christmas
@@ -660,6 +620,21 @@ UID:cand_3f77c6fa31534e8282e363db036c1d6c-occ_e36d58aaedb04eff9b9f81b2f14
 DTSTAMP:20261126T222543Z
 DTSTART:20261105T150000Z
 DTEND:20261221T210000Z
+SUMMARY:The Ever After Garden
+DESCRIPTION:Over 30\,000 illuminated white roses light up Duke of York Sq
+ uare for the festive season. Anyone can dedicate a rose to a loved one\,
+  supporting The Royal Marsden Cancer Charity.\nPrice: Free\nhttps://www.
+ royalmarsden.org/ever-after-garden
+LOCATION:Duke of York Square\, Duke of York Square\, Chelsea\, London SW3
+  4LY\, Chelsea\, London
+URL:https://www.royalmarsden.org/ever-after-garden
+END:VEVENT
+BEGIN:VEVENT
+UID:cand_3f77c6fa31534e8282e363db036c1d6c-occ_d45b547e40ab404db7aa1f3787e
+ c1641@thingstodoinyourcity
+DTSTAMP:20261126T222543Z
+DTSTART:20261206T150000Z
+DTEND;VALUE=DATE:20261221
 SUMMARY:The Ever After Garden
 DESCRIPTION:Over 30\,000 illuminated white roses light up Duke of York Sq
  uare for the festive season. Anyone can dedicate a rose to a loved one\,
