@@ -8,72 +8,11 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
-UID:cand_2f0e1db92bd5464b8efd43f4a8e727a0-occ_a6ec0b10f22a4b24b25772baefd
- 8eba0@thingstodoinyourcity
-DTSTAMP:20261213T063037Z
-DTSTART:20261213T110000Z
-DTEND:20261213T180000Z
-SUMMARY:Yokimono Festive Japanese Market
-DESCRIPTION:A free Japanese Christmas market beside the ArcelorMittal Orb
- it\, with 40 stalls of Japanese food\, sweets\, kimono\, crafts and reco
- rds\, plus live Japanese music and DJ sets.\nPrice: Free\nhttps://www.qu
- eenelizabetholympicpark.co.uk/festival/winter-adventure-2026/yokimono-ma
- rket-festive-heights
-LOCATION:Riverside East\, Queen Elizabeth Olympic Park\, Riverside East\,
-  Queen Elizabeth Olympic Park\, 5 Thornton Street\, Stratford\, London E
- 20 2AD\, Stratford\, London
-URL:https://www.queenelizabetholympicpark.co.uk/festival/winter-adventure
- -2026/yokimono-market-festive-heights
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_1ca00bc2850d41419202c1834e169ee1-occ_550f631293434e578c984d6a2dd
- bac3c@thingstodoinyourcity
-DTSTAMP:20261209T212855Z
-DTSTART:20261213T120000Z
-DTEND:20261213T180000Z
-SUMMARY:Satanic Flea Market – AntiChristmas Fayre
-DESCRIPTION:The Satanic Flea Market's anti-Christmas fair: over 160 trade
- rs sell vintage oddities\, occult trinkets\, original art\, zines\, bone
- s and taxidermy\, with fortune tellers too.\nPrice: £5\nhttps://www.fac
- ebook.com/events/1874804263778580
-LOCATION:Unlocked Shoreditch\, 118 Curtain Road\, London EC2A 3PJ\, Shore
- ditch\, London
-URL:https://www.facebook.com/events/1874804263778580
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_ba6a55ca4bae4de8b141d7d0d435c5fd-occ_775f4f099e504587be5e02021d3
- 65de1@thingstodoinyourcity
-DTSTAMP:20261212T064400Z
-DTSTART:20261213T150000Z
-DTEND:20261213T200000Z
-SUMMARY:Darklands Market
-DESCRIPTION:A dark Yuletide market of gothic art\, alternative fashion\, 
- jewellery and macabre homewares\, in The Space\, a theatre in a former c
- hurch on the Isle of Dogs. Entry is £1 at the door.\nPrice: £1\nhttps:
- //space.org.uk/event/darklands-market
-LOCATION:The Space Theatre\, 269 Westferry Road\, London E14 3RS\, Isle o
- f Dogs\, London
-URL:https://space.org.uk/event/darklands-market
-END:VEVENT
-BEGIN:VEVENT
 UID:cand_9989fed27c024c4e9a17169ce255e268-occ_58d10a516ae54ea398497f71449
  ae68c@thingstodoinyourcity
 DTSTAMP:20261212T105913Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:Angel Christmas Fair
-DESCRIPTION:Emerging and established artists and designers sell painting\
- , ceramics and jewellery. Visitors can enjoy mulled wine and buy direct 
- from the artists.\nPrice: Free
-LOCATION:Candid Arts Centre\, 3 Torrens Street\, Islington\, London EC1V 
- 1NQ\, United Kingdom\, Angel\, London
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_9989fed27c024c4e9a17169ce255e268-occ_c4392081d77d4e2e9133448037b
- 4e105@thingstodoinyourcity
-DTSTAMP:20261212T105913Z
-DTSTART:20261213T110000Z
-DTEND:20261213T180000Z
 SUMMARY:Angel Christmas Fair
 DESCRIPTION:Emerging and established artists and designers sell painting\
  , ceramics and jewellery. Visitors can enjoy mulled wine and buy direct 
@@ -326,22 +265,6 @@ UID:cand_71f6d4998ad6460ba44ba6154cd8e6e8-occ_bae1e9afff8d4241a586e064651
 DTSTAMP:20261116T012753Z
 DTSTART:20261121T100000Z
 DTEND:20261223T190000Z
-SUMMARY:Wembley Park Festive Market
-DESCRIPTION:Over 40 traders sell handmade gifts\, street food and festive
-  drinks in Market Square next to Wembley Stadium\, with live music every
-  market day and a 10-metre Christmas tree.\nPrice: Free entry\; food\, d
- rinks and shopping paid separately\nhttps://wembleypark.com/whats-on/wem
- bley-park-festive-market-2026
-LOCATION:Market Square\, Market Square\, Wembley Park\, next to Wembley S
- tadium\, Wembley Park\, London
-URL:https://wembleypark.com/whats-on/wembley-park-festive-market-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_71f6d4998ad6460ba44ba6154cd8e6e8-occ_9eef55afe54249d8be7d16e37ad
- 6c58e@thingstodoinyourcity
-DTSTAMP:20261116T012753Z
-DTSTART:20261212T100000Z
-DTEND:20261213T190000Z
 SUMMARY:Wembley Park Festive Market
 DESCRIPTION:Over 40 traders sell handmade gifts\, street food and festive
   drinks in Market Square next to Wembley Stadium\, with live music every
