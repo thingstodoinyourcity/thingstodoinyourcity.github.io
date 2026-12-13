@@ -10,7 +10,7 @@ X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
 UID:cand_2f0e1db92bd5464b8efd43f4a8e727a0-occ_a6ec0b10f22a4b24b25772baefd
  8eba0@thingstodoinyourcity
-DTSTAMP:20261213T030220Z
+DTSTAMP:20261213T063037Z
 DTSTART:20261213T110000Z
 DTEND:20261213T180000Z
 SUMMARY:Yokimono Festive Japanese Market
@@ -181,6 +181,22 @@ UID:cand_cc6e72ffa68a4d03b57c85606f5eb663-occ_1a4c885d09ff49cea7b7d2de658
  1ea75@thingstodoinyourcity
 DTSTAMP:20261202T114533Z
 DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270117
+SUMMARY:Freddie Mercury: Splendid Things
+DESCRIPTION:Eight looks from Freddie Mercury's wardrobe are shown on a fr
+ ee trail across six stops in the museum's galleries\, marking his 80th a
+ nniversary year. Seven of the pieces are on loan from Mary Austin\, his 
+ former fiancée.\nPrice: Free\; no booking needed\nhttps://www.vam.ac.uk
+ /exhibitions/freddie-mercury-splendid-things
+LOCATION:V&A South Kensington\, Cromwell Road\, London SW7 2RL\, South Ke
+ nsington\, London
+URL:https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things
+END:VEVENT
+BEGIN:VEVENT
+UID:cand_cc6e72ffa68a4d03b57c85606f5eb663-occ_6c9ee0f994e14627a6e316d7758
+ 5a51e@thingstodoinyourcity
+DTSTAMP:20261202T114533Z
+DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20270117
 SUMMARY:Freddie Mercury: Splendid Things
 DESCRIPTION:Eight looks from Freddie Mercury's wardrobe are shown on a fr
@@ -400,78 +416,78 @@ URL:https://www.institut-francais.org.uk/festivals-and-series/french-film
  -festival-london/
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_8ae1fede9bc442509c9f09838e045445-occ_466662f1ddb94c11a1611167709
- f68a3@thingstodoinyourcity
-DTSTAMP:20261207T162307Z
+UID:cand_8ae1fede9bc442509c9f09838e045445-occ_78402befca674a4faad0f67c470
+ 4168d@thingstodoinyourcity
+DTSTAMP:20261213T073031Z
 DTSTART:20261102T110000Z
 DTEND:20270104T220000Z
 SUMMARY:Southbank Centre Winter Market
-DESCRIPTION:Wooden Alpine-style cabins line the Thames with gifts from in
- dependent craft traders. Mulled wine\, churros and raclette are served w
- hile you browse.\nPrice: Free (public riverside walkway\, no tickets)\nh
- ttps://www.southbankcentre.co.uk/activity/winter-market/
-LOCATION:Queen's Walk\, Southbank Centre\, Queen's Walk\, under Hungerfor
- d Bridge\, London\, Waterloo\, London
+DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
+  traders. Huts serve mulled wine\, churros and raclette\, with a riversi
+ de fire pit.\nPrice: Free entry\nhttps://www.southbankcentre.co.uk/activ
+ ity/winter-market/
+LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
+ on\, South Bank\, London
 URL:https://www.southbankcentre.co.uk/activity/winter-market/
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_8ae1fede9bc442509c9f09838e045445-occ_78402befca674a4faad0f67c470
- 4168d@thingstodoinyourcity
-DTSTAMP:20261207T162307Z
+UID:cand_8ae1fede9bc442509c9f09838e045445-occ_f466128184fd4a25aff837531f0
+ a36f2@thingstodoinyourcity
+DTSTAMP:20261213T073031Z
 DTSTART:20261102T110000Z
 DTEND:20270104T220000Z
 SUMMARY:Southbank Centre Winter Market
-DESCRIPTION:Wooden Alpine-style cabins line the Thames with gifts from in
- dependent craft traders. Mulled wine\, churros and raclette are served w
- hile you browse.\nPrice: Free (public riverside walkway\, no tickets)\nh
- ttps://www.southbankcentre.co.uk/activity/winter-market/
-LOCATION:Queen's Walk\, Southbank Centre\, Queen's Walk\, under Hungerfor
- d Bridge\, London\, Waterloo\, London
+DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
+  traders. Huts serve mulled wine\, churros and raclette\, with a riversi
+ de fire pit.\nPrice: Free entry\nhttps://www.southbankcentre.co.uk/activ
+ ity/winter-market/
+LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
+ on\, South Bank\, London
 URL:https://www.southbankcentre.co.uk/activity/winter-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:cand_8ae1fede9bc442509c9f09838e045445-occ_f6514cd1d2ae40ecbe427482227
  c2fc9@thingstodoinyourcity
-DTSTAMP:20261207T162307Z
+DTSTAMP:20261213T073031Z
 DTSTART:20261102T110000Z
 DTEND:20270103T220000Z
 SUMMARY:Southbank Centre Winter Market
-DESCRIPTION:Wooden Alpine-style cabins line the Thames with gifts from in
- dependent craft traders. Mulled wine\, churros and raclette are served w
- hile you browse.\nPrice: Free (public riverside walkway\, no tickets)\nh
- ttps://www.southbankcentre.co.uk/activity/winter-market/
-LOCATION:Queen's Walk\, Southbank Centre\, Queen's Walk\, under Hungerfor
- d Bridge\, London\, Waterloo\, London
+DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
+  traders. Huts serve mulled wine\, churros and raclette\, with a riversi
+ de fire pit.\nPrice: Free entry\nhttps://www.southbankcentre.co.uk/activ
+ ity/winter-market/
+LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
+ on\, South Bank\, London
 URL:https://www.southbankcentre.co.uk/activity/winter-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:cand_8ae1fede9bc442509c9f09838e045445-occ_54c7d912a5f54b1badb024f83cc
  8cbbe@thingstodoinyourcity
-DTSTAMP:20261207T162307Z
+DTSTAMP:20261213T073031Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20270103
 SUMMARY:Southbank Centre Winter Market
-DESCRIPTION:Wooden Alpine-style cabins line the Thames with gifts from in
- dependent craft traders. Mulled wine\, churros and raclette are served w
- hile you browse.\nPrice: Free (public riverside walkway\, no tickets)\nh
- ttps://www.southbankcentre.co.uk/activity/winter-market/
-LOCATION:Queen's Walk\, Southbank Centre\, Queen's Walk\, under Hungerfor
- d Bridge\, London\, Waterloo\, London
+DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
+  traders. Huts serve mulled wine\, churros and raclette\, with a riversi
+ de fire pit.\nPrice: Free entry\nhttps://www.southbankcentre.co.uk/activ
+ ity/winter-market/
+LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
+ on\, South Bank\, London
 URL:https://www.southbankcentre.co.uk/activity/winter-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:cand_8ae1fede9bc442509c9f09838e045445-occ_5bc08269957043049b317c2199e
  56082@thingstodoinyourcity
-DTSTAMP:20261207T162307Z
+DTSTAMP:20261213T073031Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20270103
 SUMMARY:Southbank Centre Winter Market
-DESCRIPTION:Wooden Alpine-style cabins line the Thames with gifts from in
- dependent craft traders. Mulled wine\, churros and raclette are served w
- hile you browse.\nPrice: Free (public riverside walkway\, no tickets)\nh
- ttps://www.southbankcentre.co.uk/activity/winter-market/
-LOCATION:Queen's Walk\, Southbank Centre\, Queen's Walk\, under Hungerfor
- d Bridge\, London\, Waterloo\, London
+DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
+  traders. Huts serve mulled wine\, churros and raclette\, with a riversi
+ de fire pit.\nPrice: Free entry\nhttps://www.southbankcentre.co.uk/activ
+ ity/winter-market/
+LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
+ on\, South Bank\, London
 URL:https://www.southbankcentre.co.uk/activity/winter-market/
 END:VEVENT
 BEGIN:VEVENT
