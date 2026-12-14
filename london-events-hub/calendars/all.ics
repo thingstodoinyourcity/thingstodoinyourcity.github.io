@@ -8,17 +8,36 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
-UID:cand_9989fed27c024c4e9a17169ce255e268-occ_58d10a516ae54ea398497f71449
- ae68c@thingstodoinyourcity
-DTSTAMP:20261212T105913Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Angel Christmas Fair
-DESCRIPTION:Emerging and established artists and designers sell painting\
- , ceramics and jewellery. Visitors can enjoy mulled wine and buy direct 
- from the artists.\nPrice: Free
-LOCATION:Candid Arts Centre\, 3 Torrens Street\, Islington\, London EC1V 
- 1NQ\, United Kingdom\, Angel\, London
+UID:cand_a23a4a804ab94ea3a5ee85260cb7acdb-occ_304718e49bb6404faf270b29866
+ 930d9@thingstodoinyourcity
+DTSTAMP:20261207T211100Z
+DTSTART:20261216T210000Z
+SUMMARY:Pitchblack Playback: Bon Iver '22\, A Million' (10th Anniversary)
+DESCRIPTION:A listening session in the dark of Bon Iver's '22\, A Million
+ ' for its tenth anniversary\, played loud on a cinema sound system\, the
+ n a mystery second album. No phones or talking.\nhttps://thecastlecinema
+ .com/programme/116418/pitchblack-playback-bon-iver-22-a-million-10th-ann
+ iversary
+LOCATION:The Castle Cinema\, First floor\, 64-66 Brooksby's Walk Hackney\
+ , London E9 6DA\, Hackney\, London
+URL:https://thecastlecinema.com/programme/116418/pitchblack-playback-bon-
+ iver-22-a-million-10th-anniversary
+END:VEVENT
+BEGIN:VEVENT
+UID:cand_a23a4a804ab94ea3a5ee85260cb7acdb-occ_4b0ae08c673248aab415cb85bf2
+ ef406@thingstodoinyourcity
+DTSTAMP:20261207T211100Z
+DTSTART:20261217T210000Z
+SUMMARY:Pitchblack Playback: Bon Iver '22\, A Million' (10th Anniversary)
+DESCRIPTION:A listening session in the dark of Bon Iver's '22\, A Million
+ ' for its tenth anniversary\, played loud on a cinema sound system\, the
+ n a mystery second album. No phones or talking.\nhttps://thecastlecinema
+ .com/programme/116418/pitchblack-playback-bon-iver-22-a-million-10th-ann
+ iversary
+LOCATION:The Castle Cinema\, First floor\, 64-66 Brooksby's Walk Hackney\
+ , London E9 6DA\, Hackney\, London
+URL:https://thecastlecinema.com/programme/116418/pitchblack-playback-bon-
+ iver-22-a-million-10th-anniversary
 END:VEVENT
 BEGIN:VEVENT
 UID:cand_cc6e72ffa68a4d03b57c85606f5eb663-occ_c421cb5b41e04e36afc84780158
@@ -203,21 +222,6 @@ LOCATION:Queen's House\, Romney Rd\, London SE10 9NF\, Greenwich\, London
 URL:https://thequeenshouseicerink.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_06ea4f07e930407885f882d83df652d8-occ_6fa935e78a0046358bd5e6b3547
- 1c674@thingstodoinyourcity
-DTSTAMP:20261213T123407Z
-DTSTART:20261212T110000Z
-DTEND;VALUE=DATE:20261213
-SUMMARY:Urban Makers Christmas Market
-DESCRIPTION:About 50 designer-makers a day\, a new line-up each day\, sel
- l gifts\, homewares\, jewellery and art beside Mile End Park's reed beds
- \, with food and drink at the Urban Makers Feast.\nPrice: Free\nhttps://
- urbanmakers.co.uk/christmas-market-mile-end-ecology-pavilion
-LOCATION:Ecology Pavilion\, 125 Grove Road\, London E3 5RP\, Mile End\, L
- ondon
-URL:https://urbanmakers.co.uk/christmas-market-mile-end-ecology-pavilion
-END:VEVENT
-BEGIN:VEVENT
 UID:cand_be265cdf2c4945d8a75d69704974c4e0-occ_685431d1d4b14a6aa509bffd1f8
  1b1f3@thingstodoinyourcity
 DTSTAMP:20261203T012120Z
@@ -265,21 +269,6 @@ UID:cand_71f6d4998ad6460ba44ba6154cd8e6e8-occ_bae1e9afff8d4241a586e064651
 DTSTAMP:20261116T012753Z
 DTSTART:20261121T100000Z
 DTEND:20261223T190000Z
-SUMMARY:Wembley Park Festive Market
-DESCRIPTION:Over 40 traders sell handmade gifts\, street food and festive
-  drinks in Market Square next to Wembley Stadium\, with live music every
-  market day and a 10-metre Christmas tree.\nPrice: Free entry\; food\, d
- rinks and shopping paid separately\nhttps://wembleypark.com/whats-on/wem
- bley-park-festive-market-2026
-LOCATION:Market Square\, Market Square\, Wembley Park\, next to Wembley S
- tadium\, Wembley Park\, London
-URL:https://wembleypark.com/whats-on/wembley-park-festive-market-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_71f6d4998ad6460ba44ba6154cd8e6e8-occ_f07aaf1a426c4e658226e870609
- bdbb5@thingstodoinyourcity
-DTSTAMP:20261116T012753Z
-DTSTART:20261213T100000Z
 SUMMARY:Wembley Park Festive Market
 DESCRIPTION:Over 40 traders sell handmade gifts\, street food and festive
   drinks in Market Square next to Wembley Stadium\, with live music every
