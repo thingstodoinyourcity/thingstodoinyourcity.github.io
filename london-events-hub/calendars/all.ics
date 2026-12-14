@@ -222,6 +222,19 @@ LOCATION:Queen's House\, Romney Rd\, London SE10 9NF\, Greenwich\, London
 URL:https://thequeenshouseicerink.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:cand_7a5df9027aa944beab5096abc131edce-occ_9702e86ffa0342f19ad1299a598
+ b4b86@thingstodoinyourcity
+DTSTAMP:20261213T164112Z
+DTSTART:20261214T100000Z
+DTEND:20261214T210000Z
+SUMMARY:The Queen's House Ice Rink
+DESCRIPTION:Skate outdoors this Christmas in Greenwich's UNESCO World Her
+ itage Site. The rink offers views of the Thames and Canary Wharf.\nPrice
+ : From £19\nhttps://thequeenshouseicerink.com/
+LOCATION:Queen's House\, Romney Rd\, London SE10 9NF\, Greenwich\, London
+URL:https://thequeenshouseicerink.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:cand_be265cdf2c4945d8a75d69704974c4e0-occ_685431d1d4b14a6aa509bffd1f8
  1b1f3@thingstodoinyourcity
 DTSTAMP:20261203T012120Z
@@ -266,33 +279,46 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_71f6d4998ad6460ba44ba6154cd8e6e8-occ_bae1e9afff8d4241a586e064651
  c0c66@thingstodoinyourcity
-DTSTAMP:20261116T012753Z
+DTSTAMP:20261214T092423Z
 DTSTART:20261121T100000Z
 DTEND:20261223T190000Z
 SUMMARY:Wembley Park Festive Market
 DESCRIPTION:Over 40 traders sell handmade gifts\, street food and festive
   drinks in Market Square next to Wembley Stadium\, with live music every
-  market day and a 10-metre Christmas tree.\nPrice: Free entry\; food\, d
- rinks and shopping paid separately\nhttps://wembleypark.com/whats-on/wem
- bley-park-festive-market-2026
-LOCATION:Market Square\, Market Square\, Wembley Park\, next to Wembley S
- tadium\, Wembley Park\, London
+  market day and a 10-metre Christmas tree.\nPrice: Free\nhttps://wembley
+ park.com/whats-on/wembley-park-festive-market-2026
+LOCATION:Wembley Park\, Market Square\, Wembley Park\, next to Wembley St
+ adium\, London
+URL:https://wembleypark.com/whats-on/wembley-park-festive-market-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cand_71f6d4998ad6460ba44ba6154cd8e6e8-occ_cdff6dc47da54f92b2c35a7fb04
+ 585fa@thingstodoinyourcity
+DTSTAMP:20261214T092423Z
+DTSTART:20261121T100000Z
+DTEND:20261223T190000Z
+SUMMARY:Wembley Park Festive Market
+DESCRIPTION:Over 40 traders sell handmade gifts\, street food and festive
+  drinks in Market Square next to Wembley Stadium\, with live music every
+  market day and a 10-metre Christmas tree.\nPrice: Free\nhttps://wembley
+ park.com/whats-on/wembley-park-festive-market-2026
+LOCATION:Wembley Park\, Market Square\, Wembley Park\, next to Wembley St
+ adium\, London
 URL:https://wembleypark.com/whats-on/wembley-park-festive-market-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:cand_71f6d4998ad6460ba44ba6154cd8e6e8-occ_2cfa2a2231b44605b8cc833d03d
  a9c3f@thingstodoinyourcity
-DTSTAMP:20261116T012753Z
+DTSTAMP:20261214T092423Z
 DTSTART:20261219T100000Z
 DTEND:20261223T190000Z
 SUMMARY:Wembley Park Festive Market
 DESCRIPTION:Over 40 traders sell handmade gifts\, street food and festive
   drinks in Market Square next to Wembley Stadium\, with live music every
-  market day and a 10-metre Christmas tree.\nPrice: Free entry\; food\, d
- rinks and shopping paid separately\nhttps://wembleypark.com/whats-on/wem
- bley-park-festive-market-2026
-LOCATION:Market Square\, Market Square\, Wembley Park\, next to Wembley S
- tadium\, Wembley Park\, London
+  market day and a 10-metre Christmas tree.\nPrice: Free\nhttps://wembley
+ park.com/whats-on/wembley-park-festive-market-2026
+LOCATION:Wembley Park\, Market Square\, Wembley Park\, next to Wembley St
+ adium\, London
 URL:https://wembleypark.com/whats-on/wembley-park-festive-market-2026
 END:VEVENT
 BEGIN:VEVENT
@@ -402,6 +428,21 @@ LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
 URL:https://www.southbankcentre.co.uk/activity/winter-market/
 END:VEVENT
 BEGIN:VEVENT
+UID:cand_8ae1fede9bc442509c9f09838e045445-occ_a3a150d5c1b84b8caf655c144a0
+ a79b5@thingstodoinyourcity
+DTSTAMP:20261213T123841Z
+DTSTART:20261214T110000Z
+DTEND;VALUE=DATE:20270104
+SUMMARY:Southbank Centre Winter Market
+DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
+  traders. Huts serve mulled wine\, churros and raclette\, with a riversi
+ de fire pit.\nPrice: Free entry\nhttps://www.southbankcentre.co.uk/activ
+ ity/winter-market/
+LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
+ on\, South Bank\, London
+URL:https://www.southbankcentre.co.uk/activity/winter-market/
+END:VEVENT
+BEGIN:VEVENT
 UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_ced027bd10414158883344f98c0
  ceb1b@thingstodoinyourcity
 DTSTAMP:20261213T121856Z
@@ -439,6 +480,22 @@ UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_c34aa6f66e354a6c8a4e3be8261
 DTSTAMP:20261213T121856Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20270110
+SUMMARY:Christmas at Kew
+DESCRIPTION:The trail welcomes visitors into a stunning botanical world f
+ illed with light and music. Kew Gardens is lit in vibrant hues by an arr
+ ay of new light displays.\nPrice: £36\, children 4-15 £23\, under-4s f
+ ree\; £1 booking fee\nhttps://www.kew.org/kew-gardens/whats-on/christma
+ s
+LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
+ TW9 3AE\, Kew\, London
+URL:https://www.kew.org/kew-gardens/whats-on/christmas
+END:VEVENT
+BEGIN:VEVENT
+UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_c22acd3234b949c5aa6ffbda7a2
+ 4e959@thingstodoinyourcity
+DTSTAMP:20261213T121856Z
+DTSTART:20261214T162000Z
+DTEND;VALUE=DATE:20270103
 SUMMARY:Christmas at Kew
 DESCRIPTION:The trail welcomes visitors into a stunning botanical world f
  illed with light and music. Kew Gardens is lit in vibrant hues by an arr
