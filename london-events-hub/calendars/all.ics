@@ -8,22 +8,6 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
-UID:cand_58f04f85601e46ec8282333a9cb75172-occ_dbdc93288162424c82029d0a987
- fb216@thingstodoinyourcity
-DTSTAMP:20261214T165319Z
-DTSTART:20261211T110000Z
-DTEND:20270110T180000Z
-SUMMARY:The Affordable Black and Global Majority Art Fair
-DESCRIPTION:A month-long affordable art fair in CasildART's gallery\, sel
- ling paintings\, photography\, prints and textiles by Black and Global M
- ajority artists\, with originals from under £500.\nPrice: £6.66 includ
- ing booking fee\; early bird tickets £3.69 each\, bought in pairs (2 fo
- r 1)\nhttps://casildart.com/events-exhibitions/
-LOCATION:CasildART\, 32 Connaught Street\, London\, W2 2AF\, Connaught Vi
- llage\, London
-URL:https://casildart.com/events-exhibitions/
-END:VEVENT
-BEGIN:VEVENT
 UID:cand_a2f0f18ac2f54b769ebd2867fb27ea90-occ_27e02cd10f0c4473bb3ea021368
  86bc1@thingstodoinyourcity
 DTSTAMP:20261214T173919Z
@@ -38,21 +22,6 @@ LOCATION:Kingston School of Art at Knights Park\, Grange Road\, Kingston
  upon Thames KT1 2QJ\, Kingston upon Thames\, London
 URL:https://www.eventbrite.co.uk/e/kingston-school-of-art-festive-market-
  2026-tickets-2003668791292
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_9fe018de34f440aa83163ddea00b866c-occ_fc4915e5cd9242bf98599befb88
- 9fa12@thingstodoinyourcity
-DTSTAMP:20261214T172516Z
-DTSTART:20261215T100000Z
-DTEND:20261218T180000Z
-SUMMARY:Alfies Antique Market
-DESCRIPTION:London's biggest indoor antiques and vintage market: nearly 1
- 00 dealers on four floors selling art\, antique jewellery\, vintage fash
- ion and furnishings\, with a rooftop restaurant.\nPrice: Free\nhttps://a
- lfiesantiques.com/
-LOCATION:Alfies Antique Market\, 13-25 Church St\, Marylebone\, London\, 
- Westminster\, NW8 8DT\, Marylebone\, London
-URL:https://alfiesantiques.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:cand_a863be937be3456e8f93a2b988b24af0-occ_f0ccbde839f64230b70ad7fa404
@@ -369,28 +338,26 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_7a5df9027aa944beab5096abc131edce-occ_ed91d57c809248e09246812a333
  6adad@thingstodoinyourcity
-DTSTAMP:20261214T170047Z
+DTSTAMP:20261215T041532Z
 DTSTART:20261118T110000Z
 DTEND:20270103T210000Z
 SUMMARY:The Queen's House Ice Rink
-DESCRIPTION:Outdoor ice rink in Greenwich's UNESCO World Heritage Site\, 
- with views of the Thames and Canary Wharf. Special sessions run for todd
- lers\, students and SEND families.\nPrice: From £19\nhttps://thequeensh
- ouseicerink.com/
+DESCRIPTION:The outdoor rink sits in Greenwich's UNESCO World Heritage Si
+ te\, with views of the Thames and Canary Wharf. It is set beside the Que
+ en's House.\nPrice: From £19\nhttps://thequeenshouseicerink.com/
 LOCATION:Queen's House\, Romney Rd\, London SE10 9NF\, Greenwich\, London
 URL:https://thequeenshouseicerink.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:cand_7a5df9027aa944beab5096abc131edce-occ_d3867609334c497e8b95105a057
  66db0@thingstodoinyourcity
-DTSTAMP:20261214T170047Z
+DTSTAMP:20261215T041532Z
 DTSTART:20261123T160000Z
 DTEND:20261218T210000Z
 SUMMARY:The Queen's House Ice Rink
-DESCRIPTION:Outdoor ice rink in Greenwich's UNESCO World Heritage Site\, 
- with views of the Thames and Canary Wharf. Special sessions run for todd
- lers\, students and SEND families.\nPrice: From £19\nhttps://thequeensh
- ouseicerink.com/
+DESCRIPTION:The outdoor rink sits in Greenwich's UNESCO World Heritage Si
+ te\, with views of the Thames and Canary Wharf. It is set beside the Que
+ en's House.\nPrice: From £19\nhttps://thequeenshouseicerink.com/
 LOCATION:Queen's House\, Romney Rd\, London SE10 9NF\, Greenwich\, London
 URL:https://thequeenshouseicerink.com/
 END:VEVENT
