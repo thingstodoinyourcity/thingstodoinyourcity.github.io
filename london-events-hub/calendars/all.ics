@@ -58,23 +58,9 @@ URL:https://www.eventbrite.co.uk/e/reme-house-pilates-control-room-a-at-b
  attersea-power-station-tickets-2004375272396
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_235a9800c88840c59d576a3cd57b2f05-occ_2d7e69bcb999466e9070fee6c8d
- dfa94@thingstodoinyourcity
-DTSTAMP:20261214T181741Z
-DTSTART:20261216T170000Z
-DTEND:20261216T210000Z
-SUMMARY:Christmas Wednesdays on Columbia Road
-DESCRIPTION:More than 60 independent shops\, cafés and galleries on Colu
- mbia Road and in the Ezra Street courtyard stay open until 9pm\, with mu
- lled wine and mince pies. No carols this year.\nPrice: Free\nhttps://col
- umbiaroad.info/
-LOCATION:Columbia Road\, Columbia Road\, London E2 7RG\, London
-URL:https://columbiaroad.info/
-END:VEVENT
-BEGIN:VEVENT
 UID:cand_235a9800c88840c59d576a3cd57b2f05-occ_81ffcf40a0094238953bbc18225
  df21b@thingstodoinyourcity
-DTSTAMP:20261214T181741Z
+DTSTAMP:20261215T111608Z
 DTSTART:20261216T170000Z
 DTEND:20261216T210000Z
 SUMMARY:Christmas Wednesdays on Columbia Road
@@ -88,7 +74,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_a700f7d44e984370b53b792105c6d01f-occ_7719d7975ac54588aad476049da
  8d04b@thingstodoinyourcity
-DTSTAMP:20261214T180114Z
+DTSTAMP:20261215T090630Z
 DTSTART:20261215T183000Z
 DTEND:20261215T210000Z
 SUMMARY:Christmas Pottery Singles Night
@@ -362,6 +348,19 @@ LOCATION:Queen's House\, Romney Rd\, London SE10 9NF\, Greenwich\, London
 URL:https://thequeenshouseicerink.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:cand_7a5df9027aa944beab5096abc131edce-occ_d06b1ef8237640b5bbe61f3ea3f
+ b9e9c@thingstodoinyourcity
+DTSTAMP:20261215T041532Z
+DTSTART:20261215T100000Z
+DTEND:20261215T210000Z
+SUMMARY:The Queen's House Ice Rink
+DESCRIPTION:The outdoor rink sits in Greenwich's UNESCO World Heritage Si
+ te\, with views of the Thames and Canary Wharf. It is set beside the Que
+ en's House.\nPrice: From £19\nhttps://thequeenshouseicerink.com/
+LOCATION:Queen's House\, Romney Rd\, London SE10 9NF\, Greenwich\, London
+URL:https://thequeenshouseicerink.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:cand_be265cdf2c4945d8a75d69704974c4e0-occ_685431d1d4b14a6aa509bffd1f8
  1b1f3@thingstodoinyourcity
 DTSTAMP:20261203T012120Z
@@ -603,16 +602,30 @@ LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
 URL:https://www.southbankcentre.co.uk/activity/winter-market/
 END:VEVENT
 BEGIN:VEVENT
+UID:cand_8ae1fede9bc442509c9f09838e045445-occ_53b75e84e5bb4fa79083e3dec44
+ 11898@thingstodoinyourcity
+DTSTAMP:20261213T123841Z
+DTSTART:20261215T110000Z
+SUMMARY:Southbank Centre Winter Market
+DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
+  traders. Huts serve mulled wine\, churros and raclette\, with a riversi
+ de fire pit.\nPrice: Free entry\nhttps://www.southbankcentre.co.uk/activ
+ ity/winter-market/
+LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
+ on\, South Bank\, London
+URL:https://www.southbankcentre.co.uk/activity/winter-market/
+END:VEVENT
+BEGIN:VEVENT
 UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_ced027bd10414158883344f98c0
  ceb1b@thingstodoinyourcity
-DTSTAMP:20261214T140227Z
+DTSTAMP:20261215T100604Z
 DTSTART:20261113T162000Z
 DTEND:20270103T220000Z
 SUMMARY:Christmas at Kew
-DESCRIPTION:The trail welcomes visitors into a botanical world filled wit
- h light and music. Kew Gardens is lit in vibrant hues by new light displ
- ays.\nPrice: £36\, children 4-15 £23\, under-4s free\; £1 booking fee
- \nhttps://www.kew.org/kew-gardens/whats-on/christmas
+DESCRIPTION:Visitors are welcomed into a botanical world filled with ligh
+ t and music. New light displays illuminate Kew Gardens in vibrant hues.\
+ nPrice: £36\, children 4-15 £23\, under-4s free\; £1 booking fee\nhtt
+ ps://www.kew.org/kew-gardens/whats-on/christmas
 LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
  TW9 3AE\, Kew\, London
 URL:https://www.kew.org/kew-gardens/whats-on/christmas
@@ -620,14 +633,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_9f7ff8f3bd034ffca96f50fe1be
  a564a@thingstodoinyourcity
-DTSTAMP:20261214T140227Z
+DTSTAMP:20261215T100604Z
 DTSTART:20261115T162000Z
 DTEND;VALUE=DATE:20270103
 SUMMARY:Christmas at Kew
-DESCRIPTION:The trail welcomes visitors into a botanical world filled wit
- h light and music. Kew Gardens is lit in vibrant hues by new light displ
- ays.\nPrice: £36\, children 4-15 £23\, under-4s free\; £1 booking fee
- \nhttps://www.kew.org/kew-gardens/whats-on/christmas
+DESCRIPTION:Visitors are welcomed into a botanical world filled with ligh
+ t and music. New light displays illuminate Kew Gardens in vibrant hues.\
+ nPrice: £36\, children 4-15 £23\, under-4s free\; £1 booking fee\nhtt
+ ps://www.kew.org/kew-gardens/whats-on/christmas
 LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
  TW9 3AE\, Kew\, London
 URL:https://www.kew.org/kew-gardens/whats-on/christmas
@@ -635,29 +648,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_c34aa6f66e354a6c8a4e3be8261
  02f8a@thingstodoinyourcity
-DTSTAMP:20261214T140227Z
-DTSTART;VALUE=DATE:20261214
+DTSTAMP:20261215T100604Z
+DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20270110
 SUMMARY:Christmas at Kew
-DESCRIPTION:The trail welcomes visitors into a botanical world filled wit
- h light and music. Kew Gardens is lit in vibrant hues by new light displ
- ays.\nPrice: £36\, children 4-15 £23\, under-4s free\; £1 booking fee
- \nhttps://www.kew.org/kew-gardens/whats-on/christmas
-LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
- TW9 3AE\, Kew\, London
-URL:https://www.kew.org/kew-gardens/whats-on/christmas
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_c72b57b5cbff4e1b9409889c2d4
- 7f873@thingstodoinyourcity
-DTSTAMP:20261214T140227Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20270103
-SUMMARY:Christmas at Kew
-DESCRIPTION:The trail welcomes visitors into a botanical world filled wit
- h light and music. Kew Gardens is lit in vibrant hues by new light displ
- ays.\nPrice: £36\, children 4-15 £23\, under-4s free\; £1 booking fee
- \nhttps://www.kew.org/kew-gardens/whats-on/christmas
+DESCRIPTION:Visitors are welcomed into a botanical world filled with ligh
+ t and music. New light displays illuminate Kew Gardens in vibrant hues.\
+ nPrice: £36\, children 4-15 £23\, under-4s free\; £1 booking fee\nhtt
+ ps://www.kew.org/kew-gardens/whats-on/christmas
 LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
  TW9 3AE\, Kew\, London
 URL:https://www.kew.org/kew-gardens/whats-on/christmas
