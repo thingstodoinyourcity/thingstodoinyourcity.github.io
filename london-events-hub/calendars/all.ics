@@ -10,7 +10,7 @@ X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
 UID:cand_a2f0f18ac2f54b769ebd2867fb27ea90-occ_27e02cd10f0c4473bb3ea021368
  86bc1@thingstodoinyourcity
-DTSTAMP:20261214T173919Z
+DTSTAMP:20261215T081249Z
 DTSTART:20261216T100000Z
 DTEND:20261217T170000Z
 SUMMARY:Kingston School of Art Festive Market
@@ -43,7 +43,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_d98b63ef9b5d4e9090d8f3e6b0168635-occ_ba6f5d27320442c993bd8f001d6
  38f17@thingstodoinyourcity
-DTSTAMP:20261214T175909Z
+DTSTAMP:20261215T070448Z
 DTSTART:20261215T180000Z
 DTEND:20261215T200000Z
 SUMMARY:Réme House Pilates: Control Room A
@@ -495,6 +495,22 @@ DESCRIPTION:Around 50 indoor and outdoor stalls offer second-hand goods a
 LOCATION:Princess May School\, Princess May School\, Barretts Grove\, Sto
  ke Newington\, London\, Hackney\, N16 8DF\, Hackney\, London
 URL:https://www.londoncarboot.com/venues/princess-may-school/
+END:VEVENT
+BEGIN:VEVENT
+UID:cand_9611d2047ba54ee2ab5a52f4acd75278-occ_ca6fe82bb46b419f8490bdf05a9
+ 05467@thingstodoinyourcity
+DTSTAMP:20261202T033324Z
+DTSTART:20261217T070000Z
+DTEND:20261217T130000Z
+SUMMARY:Tottenham Car Boot Sale
+DESCRIPTION:A Thursday morning car boot sale with up to 70 sellers on the
+  car park of Tottenham Community Sports Centre\, running since 1995.\nPr
+ ice: Free\nhttps://www.countrysidepromotions.co.uk/car-boots/tottenham-c
+ ar-boot
+LOCATION:Tottenham Community Sports Centre\, Tottenham Community Sports C
+ entre\, 701-703 High Road\, Haringey\, N17 8AD\, Haringey\, Greater Lond
+ on\, London
+URL:https://www.countrysidepromotions.co.uk/car-boots/tottenham-car-boot
 END:VEVENT
 BEGIN:VEVENT
 UID:cand_8ae1fede9bc442509c9f09838e045445-occ_78402befca674a4faad0f67c470
