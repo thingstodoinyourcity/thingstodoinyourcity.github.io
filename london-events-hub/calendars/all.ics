@@ -336,6 +336,20 @@ LOCATION:Queen's House\, Romney Rd\, London SE10 9NF\, Greenwich\, London
 URL:https://thequeenshouseicerink.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:cand_7a5df9027aa944beab5096abc131edce-occ_3a9f09e2c80140a29598ce8db46
+ aaaf1@thingstodoinyourcity
+DTSTAMP:20261216T072246Z
+DTSTART:20261216T100000Z
+DTEND:20261216T210000Z
+SUMMARY:The Queen's House Ice Rink
+DESCRIPTION:The outdoor rink sits in Greenwich's UNESCO World Heritage Si
+ te\, with views of the Thames and Canary Wharf. It is set beside the Que
+ en's House architecture.\nPrice: From £19\nhttps://thequeenshouseicerin
+ k.com/
+LOCATION:Queen's House\, Romney Rd\, London SE10 9NF\, Greenwich\, London
+URL:https://thequeenshouseicerink.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:cand_be265cdf2c4945d8a75d69704974c4e0-occ_685431d1d4b14a6aa509bffd1f8
  1b1f3@thingstodoinyourcity
 DTSTAMP:20261203T012120Z
@@ -566,6 +580,21 @@ UID:cand_8ae1fede9bc442509c9f09838e045445-occ_a3a150d5c1b84b8caf655c144a0
  a79b5@thingstodoinyourcity
 DTSTAMP:20261213T123841Z
 DTSTART:20261214T110000Z
+DTEND;VALUE=DATE:20270104
+SUMMARY:Southbank Centre Winter Market
+DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
+  traders. Huts serve mulled wine\, churros and raclette\, with a riversi
+ de fire pit.\nPrice: Free entry\nhttps://www.southbankcentre.co.uk/activ
+ ity/winter-market/
+LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
+ on\, South Bank\, London
+URL:https://www.southbankcentre.co.uk/activity/winter-market/
+END:VEVENT
+BEGIN:VEVENT
+UID:cand_8ae1fede9bc442509c9f09838e045445-occ_8b1cf078cb304c59acba293d1f8
+ dd036@thingstodoinyourcity
+DTSTAMP:20261213T123841Z
+DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20270104
 SUMMARY:Southbank Centre Winter Market
 DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
