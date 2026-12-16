@@ -8,22 +8,6 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
-UID:cand_58f04f85601e46ec8282333a9cb75172-occ_dbdc93288162424c82029d0a987
- fb216@thingstodoinyourcity
-DTSTAMP:20261216T073146Z
-DTSTART:20261211T110000Z
-DTEND:20270110T180000Z
-SUMMARY:The Affordable Black and Global Majority Art Fair
-DESCRIPTION:A month-long affordable art fair in CasildART's gallery\, sel
- ling paintings\, photography\, prints and textiles by Black and Global M
- ajority artists\, with originals from under £500.\nPrice: £6.66 includ
- ing booking fee\; early bird tickets £3.69 each\, bought in pairs (2 fo
- r 1)\nhttps://casildart.com/events-exhibitions/
-LOCATION:CasildART\, 32 Connaught Street\, London\, W2 2AF\, Connaught Vi
- llage\, London
-URL:https://casildart.com/events-exhibitions/
-END:VEVENT
-BEGIN:VEVENT
 UID:cand_a2f0f18ac2f54b769ebd2867fb27ea90-occ_27e02cd10f0c4473bb3ea021368
  86bc1@thingstodoinyourcity
 DTSTAMP:20261216T084649Z
@@ -103,36 +87,6 @@ UID:cand_a691494c3be34eb0ad80cee53c93bf45-occ_825d57b89acc47abaa3991f7024
  2f574-2026-12-30T11:00:00+00:00@thingstodoinyourcity
 DTSTAMP:20261214T163621Z
 DTSTART:20261230T110000Z
-SUMMARY:Urban Makers Wednesdays
-DESCRIPTION:A midweek guest market of independent makers on the Lamb Stre
- et side of Old Spitalfields Market\, selling jewellery\, candles\, art\,
-  stationery and homeware.\nPrice: Free\nhttps://oldspitalfieldsmarket.co
- m/events/urban-makers-wednesdays
-LOCATION:Old Spitalfields Market\, 16 Horner Square\, London E1 6EW\, Sho
- reditch and Spitalfields\, London
-URL:https://oldspitalfieldsmarket.com/events/urban-makers-wednesdays
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_a691494c3be34eb0ad80cee53c93bf45-occ_aabcfb832e3146f0b971f30826a
- 3337f@thingstodoinyourcity
-DTSTAMP:20261214T163621Z
-DTSTART:20261216T110000Z
-DTEND:20261216T170000Z
-SUMMARY:Urban Makers Wednesdays
-DESCRIPTION:A midweek guest market of independent makers on the Lamb Stre
- et side of Old Spitalfields Market\, selling jewellery\, candles\, art\,
-  stationery and homeware.\nPrice: Free\nhttps://oldspitalfieldsmarket.co
- m/events/urban-makers-wednesdays
-LOCATION:Old Spitalfields Market\, 16 Horner Square\, London E1 6EW\, Sho
- reditch and Spitalfields\, London
-URL:https://oldspitalfieldsmarket.com/events/urban-makers-wednesdays
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_a691494c3be34eb0ad80cee53c93bf45-occ_bcc16aae89e3459aa2d4cd4de79
- 21e05@thingstodoinyourcity
-DTSTAMP:20261214T163621Z
-DTSTART:20261216T110000Z
-DTEND:20261216T170000Z
 SUMMARY:Urban Makers Wednesdays
 DESCRIPTION:A midweek guest market of independent makers on the Lamb Stre
  et side of Old Spitalfields Market\, selling jewellery\, candles\, art\,
