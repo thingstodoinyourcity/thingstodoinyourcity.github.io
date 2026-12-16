@@ -26,7 +26,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_a863be937be3456e8f93a2b988b24af0-occ_f0ccbde839f64230b70ad7fa404
  ade1f@thingstodoinyourcity
-DTSTAMP:20261215T122007Z
+DTSTAMP:20261215T234758Z
 DTSTART:20261217T171500Z
 DTEND:20261217T200000Z
 SUMMARY:Christmas at Threadneedle Street: a Museum late
@@ -41,23 +41,6 @@ URL:https://www.bankofengland.co.uk/museum/whats-on/2026/december/christm
  as-at-threadneedle-street
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_d98b63ef9b5d4e9090d8f3e6b0168635-occ_ba6f5d27320442c993bd8f001d6
- 38f17@thingstodoinyourcity
-DTSTAMP:20261215T070448Z
-DTSTART:20261215T180000Z
-DTEND:20261215T200000Z
-SUMMARY:Réme House Pilates: Control Room A
-DESCRIPTION:Réme House hosts Pilates in Control Room A\, a space not ord
- inarily open to the public. Guests get a goodie bag worth over £100\, p
- lus DJ\, food and drinks.\nPrice: £64.63\nhttps://www.eventbrite.co.uk/
- e/reme-house-pilates-control-room-a-at-battersea-power-station-tickets-2
- 004375272396
-LOCATION:Battersea Power Station\, Circus Road West\, London SW11 8DD\, B
- attersea\, London
-URL:https://www.eventbrite.co.uk/e/reme-house-pilates-control-room-a-at-b
- attersea-power-station-tickets-2004375272396
-END:VEVENT
-BEGIN:VEVENT
 UID:cand_235a9800c88840c59d576a3cd57b2f05-occ_81ffcf40a0094238953bbc18225
  df21b@thingstodoinyourcity
 DTSTAMP:20261215T111608Z
@@ -70,22 +53,6 @@ DESCRIPTION:More than 60 independent shops\, cafés and galleries on Colu
  umbiaroad.info/
 LOCATION:Columbia Road\, Columbia Road\, London E2 7RG\, London
 URL:https://columbiaroad.info/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_a700f7d44e984370b53b792105c6d01f-occ_7719d7975ac54588aad476049da
- 8d04b@thingstodoinyourcity
-DTSTAMP:20261215T090630Z
-DTSTART:20261215T183000Z
-DTEND:20261215T210000Z
-SUMMARY:Christmas Pottery Singles Night
-DESCRIPTION:A Christmas pottery-painting evening for singles aged 21+\, r
- un by Thursday at Fulham's Pottery Cafe. The £15 ticket is entry\; a £
- 8.95 studio fee and your piece are paid there.\nPrice: £15\nhttps://www
- .thursday.com/events/london/tuesday-christmas-pottery-singles-night
-LOCATION:Pottery Cafe\, 735 Fulham Rd.\, London SW6 5UL\, UK\, Fulham\, L
- ondon
-URL:https://www.thursday.com/events/london/tuesday-christmas-pottery-sing
- les-night
 END:VEVENT
 BEGIN:VEVENT
 UID:cand_a691494c3be34eb0ad80cee53c93bf45-occ_aabcfb832e3146f0b971f30826a
@@ -301,19 +268,6 @@ UID:cand_7a5df9027aa944beab5096abc131edce-occ_d3867609334c497e8b95105a057
 DTSTAMP:20261215T041532Z
 DTSTART:20261123T160000Z
 DTEND:20261218T210000Z
-SUMMARY:The Queen's House Ice Rink
-DESCRIPTION:The outdoor rink sits in Greenwich's UNESCO World Heritage Si
- te\, with views of the Thames and Canary Wharf. It is set beside the Que
- en's House.\nPrice: From £19\nhttps://thequeenshouseicerink.com/
-LOCATION:Queen's House\, Romney Rd\, London SE10 9NF\, Greenwich\, London
-URL:https://thequeenshouseicerink.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_7a5df9027aa944beab5096abc131edce-occ_d06b1ef8237640b5bbe61f3ea3f
- b9e9c@thingstodoinyourcity
-DTSTAMP:20261215T041532Z
-DTSTART:20261215T100000Z
-DTEND:20261215T210000Z
 SUMMARY:The Queen's House Ice Rink
 DESCRIPTION:The outdoor rink sits in Greenwich's UNESCO World Heritage Si
  te\, with views of the Thames and Canary Wharf. It is set beside the Que
@@ -553,20 +507,6 @@ UID:cand_8ae1fede9bc442509c9f09838e045445-occ_a3a150d5c1b84b8caf655c144a0
 DTSTAMP:20261213T123841Z
 DTSTART:20261214T110000Z
 DTEND;VALUE=DATE:20270104
-SUMMARY:Southbank Centre Winter Market
-DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
-  traders. Huts serve mulled wine\, churros and raclette\, with a riversi
- de fire pit.\nPrice: Free entry\nhttps://www.southbankcentre.co.uk/activ
- ity/winter-market/
-LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
- on\, South Bank\, London
-URL:https://www.southbankcentre.co.uk/activity/winter-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_8ae1fede9bc442509c9f09838e045445-occ_53b75e84e5bb4fa79083e3dec44
- 11898@thingstodoinyourcity
-DTSTAMP:20261213T123841Z
-DTSTART:20261215T110000Z
 SUMMARY:Southbank Centre Winter Market
 DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
   traders. Huts serve mulled wine\, churros and raclette\, with a riversi
