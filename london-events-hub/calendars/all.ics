@@ -232,6 +232,19 @@ LOCATION:Queen's House\, Romney Rd\, London SE10 9NF\, Greenwich\, London
 URL:https://thequeenshouseicerink.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:cand_7a5df9027aa944beab5096abc131edce-occ_dc60864e06ed434e811701f9bd7
+ 2ba1e@thingstodoinyourcity
+DTSTAMP:20261217T092139Z
+DTSTART:20261217T100000Z
+DTEND:20261217T210000Z
+SUMMARY:The Queen's House Ice Rink
+DESCRIPTION:Skate outdoors this Christmas in Greenwich's UNESCO World Her
+ itage Site. The rink offers views of the Thames and Canary Wharf.\nPrice
+ : From £19\nhttps://thequeenshouseicerink.com/
+LOCATION:Queen's House\, Romney Rd\, London SE10 9NF\, Greenwich\, London
+URL:https://thequeenshouseicerink.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:cand_be265cdf2c4945d8a75d69704974c4e0-occ_685431d1d4b14a6aa509bffd1f8
  1b1f3@thingstodoinyourcity
 DTSTAMP:20261203T012120Z
@@ -367,22 +380,6 @@ LOCATION:Princess May School\, Princess May School\, Barretts Grove\, Sto
 URL:https://www.londoncarboot.com/venues/princess-may-school/
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_9611d2047ba54ee2ab5a52f4acd75278-occ_ca6fe82bb46b419f8490bdf05a9
- 05467@thingstodoinyourcity
-DTSTAMP:20261202T033324Z
-DTSTART:20261217T070000Z
-DTEND:20261217T130000Z
-SUMMARY:Tottenham Car Boot Sale
-DESCRIPTION:A Thursday morning car boot sale with up to 70 sellers on the
-  car park of Tottenham Community Sports Centre\, running since 1995.\nPr
- ice: Free\nhttps://www.countrysidepromotions.co.uk/car-boots/tottenham-c
- ar-boot
-LOCATION:Tottenham Community Sports Centre\, Tottenham Community Sports C
- entre\, 701-703 High Road\, Haringey\, N17 8AD\, Haringey\, Greater Lond
- on\, London
-URL:https://www.countrysidepromotions.co.uk/car-boots/tottenham-car-boot
-END:VEVENT
-BEGIN:VEVENT
 UID:cand_8ae1fede9bc442509c9f09838e045445-occ_78402befca674a4faad0f67c470
  4168d@thingstodoinyourcity
 DTSTAMP:20261213T123841Z
@@ -477,6 +474,21 @@ UID:cand_8ae1fede9bc442509c9f09838e045445-occ_8b1cf078cb304c59acba293d1f8
  dd036@thingstodoinyourcity
 DTSTAMP:20261213T123841Z
 DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20270104
+SUMMARY:Southbank Centre Winter Market
+DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
+  traders. Huts serve mulled wine\, churros and raclette\, with a riversi
+ de fire pit.\nPrice: Free entry\nhttps://www.southbankcentre.co.uk/activ
+ ity/winter-market/
+LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
+ on\, South Bank\, London
+URL:https://www.southbankcentre.co.uk/activity/winter-market/
+END:VEVENT
+BEGIN:VEVENT
+UID:cand_8ae1fede9bc442509c9f09838e045445-occ_ff9fdbb5a9384df7aa5e4dfc4a4
+ 2f8d5@thingstodoinyourcity
+DTSTAMP:20261213T123841Z
+DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20270104
 SUMMARY:Southbank Centre Winter Market
 DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
