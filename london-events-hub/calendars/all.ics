@@ -83,7 +83,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_8f51445cf59d4c4d8b04ec8dbadc8fa8-occ_789f529359e440ae8838a510819
  7e11b@thingstodoinyourcity
-DTSTAMP:20261216T171242Z
+DTSTAMP:20261217T234426Z
 DTSTART:20261219T140000Z
 DTEND:20261219T180000Z
 SUMMARY:Spider-Man: Across the Spider-Verse in Concert
@@ -169,38 +169,6 @@ LOCATION:No.42 Coffee Junction\, 42 Provost Street\, London N1 7SU\, Old
  Street\, London
 URL:https://www.skiddle.com/whats-on/London/No.42-Coffee-Junction/Vintage
  --Handmade-Christmas-Market---Old-Street-London/43342094/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_58f04f85601e46ec8282333a9cb75172-occ_dbdc93288162424c82029d0a987
- fb216@thingstodoinyourcity
-DTSTAMP:20261217T083801Z
-DTSTART:20261211T110000Z
-DTEND:20270110T180000Z
-SUMMARY:The Affordable Black and Global Majority Art Fair
-DESCRIPTION:A month-long affordable art fair in CasildART's gallery\, sel
- ling paintings\, photography\, prints and textiles by Black and Global M
- ajority artists\, with originals from under £500.\nPrice: £6.66 includ
- ing booking fee\; early bird tickets £3.69 each\, bought in pairs (2 fo
- r 1)\nhttps://casildart.com/events-exhibitions/
-LOCATION:CasildART\, 32 Connaught Street\, London\, W2 2AF\, Connaught Vi
- llage\, London
-URL:https://casildart.com/events-exhibitions/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_a23a4a804ab94ea3a5ee85260cb7acdb-occ_4b0ae08c673248aab415cb85bf2
- ef406@thingstodoinyourcity
-DTSTAMP:20261207T211100Z
-DTSTART:20261217T210000Z
-SUMMARY:Pitchblack Playback: Bon Iver '22\, A Million' (10th Anniversary)
-DESCRIPTION:A listening session in the dark of Bon Iver's '22\, A Million
- ' for its tenth anniversary\, played loud on a cinema sound system\, the
- n a mystery second album. No phones or talking.\nhttps://thecastlecinema
- .com/programme/116418/pitchblack-playback-bon-iver-22-a-million-10th-ann
- iversary
-LOCATION:The Castle Cinema\, First floor\, 64-66 Brooksby's Walk Hackney\
- , London E9 6DA\, Hackney\, London
-URL:https://thecastlecinema.com/programme/116418/pitchblack-playback-bon-
- iver-22-a-million-10th-anniversary
 END:VEVENT
 BEGIN:VEVENT
 UID:cand_cc6e72ffa68a4d03b57c85606f5eb663-occ_428567bfc8644d3aba86155b214
@@ -293,6 +261,21 @@ LOCATION:V&A South Kensington\, Cromwell Road\, London SW7 2RL\, South Ke
 URL:https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things
 END:VEVENT
 BEGIN:VEVENT
+UID:cand_cc6e72ffa68a4d03b57c85606f5eb663-occ_643a4da6499c4f3288331c695a7
+ 3570f@thingstodoinyourcity
+DTSTAMP:20261217T220713Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270117
+SUMMARY:Freddie Mercury: Splendid Things
+DESCRIPTION:Eight looks span Freddie Mercury's career\, from music videos
+  to performances. The free\, no-ticket trail runs across the museum.\nPr
+ ice: Free\; no booking needed\nhttps://www.vam.ac.uk/exhibitions/freddie
+ -mercury-splendid-things
+LOCATION:V&A South Kensington\, Cromwell Road\, London SW7 2RL\, South Ke
+ nsington\, London
+URL:https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things
+END:VEVENT
+BEGIN:VEVENT
 UID:cand_cc6e72ffa68a4d03b57c85606f5eb663-occ_e5793a53f5a44023a6132a1c1c1
  21e69@thingstodoinyourcity
 DTSTAMP:20261217T220713Z
@@ -362,9 +345,23 @@ LOCATION:Queen's House\, Romney Rd\, London SE10 9NF\, Greenwich\, London
 URL:https://thequeenshouseicerink.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:cand_be265cdf2c4945d8a75d69704974c4e0-occ_e6f2b4e9c4eb43dfa0501f20d7e
+ fce38@thingstodoinyourcity
+DTSTAMP:20261218T014017Z
+DTSTART:20261112T150000Z
+DTEND;VALUE=DATE:20261231
+SUMMARY:White Christmas at Seven Dials Market
+DESCRIPTION:Snow falls inside the Covent Garden food hall every day at 3p
+ m and 8pm\, with Baileys cocktails\, traders' festive specials and live 
+ music on Fridays and Saturdays.\nPrice: Free\nhttps://www.sevendialsmark
+ et.com/whats-on/white-christmas/
+LOCATION:Seven Dials Market\, Covent Garden\, London\, London
+URL:https://www.sevendialsmarket.com/whats-on/white-christmas/
+END:VEVENT
+BEGIN:VEVENT
 UID:cand_be265cdf2c4945d8a75d69704974c4e0-occ_685431d1d4b14a6aa509bffd1f8
  1b1f3@thingstodoinyourcity
-DTSTAMP:20261203T012120Z
+DTSTAMP:20261218T014017Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261231
 SUMMARY:White Christmas at Seven Dials Market
@@ -378,8 +375,22 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cand_be265cdf2c4945d8a75d69704974c4e0-occ_a9878ba6cf0b4dcb9a94e2adbb6
  2b520@thingstodoinyourcity
-DTSTAMP:20261203T012120Z
+DTSTAMP:20261218T014017Z
 DTSTART:20261113T150000Z
+DTEND;VALUE=DATE:20261231
+SUMMARY:White Christmas at Seven Dials Market
+DESCRIPTION:Snow falls inside the Covent Garden food hall every day at 3p
+ m and 8pm\, with Baileys cocktails\, traders' festive specials and live 
+ music on Fridays and Saturdays.\nPrice: Free\nhttps://www.sevendialsmark
+ et.com/whats-on/white-christmas/
+LOCATION:Seven Dials Market\, Covent Garden\, London\, London
+URL:https://www.sevendialsmarket.com/whats-on/white-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:cand_be265cdf2c4945d8a75d69704974c4e0-occ_5921112ffb544d04a4678425354
+ de4f1@thingstodoinyourcity
+DTSTAMP:20261218T014017Z
+DTSTART:20261113T200000Z
 DTEND;VALUE=DATE:20261231
 SUMMARY:White Christmas at Seven Dials Market
 DESCRIPTION:Snow falls inside the Covent Garden food hall every day at 3p
