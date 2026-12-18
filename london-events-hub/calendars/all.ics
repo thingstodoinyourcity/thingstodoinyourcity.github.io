@@ -8,81 +8,86 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
-UID:cand_b761c293aaa64a588ef35d3f538c3a37-occ_a35f000b45e749d5b4d26aba676
- 1b1e9@thingstodoinyourcity
+UID:cand_b761c293aaa64a588ef35d3f538c3a37-20261218@thingstodoinyourcity
 DTSTAMP:20261216T221554Z
-DTSTART:20261217T120000Z
-DTEND:20261220T180000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
 SUMMARY:Shōtengai Pan-Asian Christmas Market
-DESCRIPTION:A market inspired by Japanese shopping streets\, featuring pa
- n-Asian food and crafts from independent businesses. It is a great spot 
- for unique gifts and lunch.\nPrice: Free
+DESCRIPTION:Until Sun 20 Dec\, 12:00–18:00\nA market inspired by Japane
+ se shopping streets\, featuring pan-Asian food and crafts from independe
+ nt businesses. It is a great spot for unique gifts and lunch.\nPrice: Fr
+ ee
 LOCATION:Lower Stable Street\, Lower Stable Street\, Coal Drops Yard\, Ki
  ng’s Cross\, London N1C 4LW\, King’s Cross\, London
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_b472c9f0dceb4d09a6403b7d6a0ad610-occ_ed923eab15924041b1b6e0f338b
- a9174@thingstodoinyourcity
-DTSTAMP:20261216T155337Z
-DTSTART:20261220T110000Z
-DTEND:20261220T170000Z
-SUMMARY:Black Eats Christmas Market
-DESCRIPTION:A festive Black Eats market of more than 50 Black-owned retai
- l stalls\, with DJs all day\, a photo booth\, and free face painting and
-  crafts for children. Free\; book an arrival slot.\nPrice: Free\nhttps:/
- /wembleypark.com/whats-on/black-eats-christmas-market-20-dec-26/
-LOCATION:BOXPARK Wembley\, Olympic Way\, HA9 0JT\, Wembley Park\, London
-URL:https://wembleypark.com/whats-on/black-eats-christmas-market-20-dec-2
- 6/
+UID:cand_ea878eb1680141c7ade1417f4c4c3a80-20261218@thingstodoinyourcity
+DTSTAMP:20261216T181347Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Vintage & Handmade Christmas Market
+DESCRIPTION:Until Sun 20 Dec\, 11:00–18:00\nAn indoor Christmas market 
+ of vintage and handmade things: vintage Chanel\, Mikimoto and Tasaki pea
+ rls\, handmade jewellery\, felt dolls\, crochet and illustrated cards. D
+ ogs welcome.\nPrice: Free\nhttps://www.skiddle.com/whats-on/London/No.42
+ -Coffee-Junction/Vintage--Handmade-Christmas-Market---Old-Street-London/
+ 43342094/
+LOCATION:No.42 Coffee Junction\, 42 Provost Street\, London N1 7SU\, Old 
+ Street\, London
+URL:https://www.skiddle.com/whats-on/London/No.42-Coffee-Junction/Vintage
+ --Handmade-Christmas-Market---Old-Street-London/43342094/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_ab4c3f601b4a461a9e1aea9478754459-occ_2ec43681d1f04dbc98d45595c50
- 2c5d6@thingstodoinyourcity
-DTSTAMP:20261216T161011Z
-DTSTART:20261219T200000Z
-DTEND:20261219T230000Z
-SUMMARY:Silent Disco in the Painted Hall
-DESCRIPTION:A silent disco in the Old Royal Naval College's Painted Hall\
- , with three headphone channels of pop\, R&B and indie hits and a bar. F
- or adults 18 and over.\nPrice: £40\; concessions £30\nhttps://ornc.org
- /whats-on/silent-disco/
-LOCATION:the Painted Hall\, Painted Hall\, Old Royal Naval College\, King
-  William Walk\, Greenwich\, London\, SE10 9NN\, Greenwich\, London
-URL:https://ornc.org/whats-on/silent-disco/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_ab4c3f601b4a461a9e1aea9478754459-occ_3d681fc428234541bec03d3966b
- 12f88@thingstodoinyourcity
-DTSTAMP:20261216T161011Z
-DTSTART:20261219T200000Z
-DTEND:20261219T230000Z
-SUMMARY:Silent Disco in the Painted Hall
-DESCRIPTION:A silent disco in the Old Royal Naval College's Painted Hall\
- , with three headphone channels of pop\, R&B and indie hits and a bar. F
- or adults 18 and over.\nPrice: £40\; concessions £30\nhttps://ornc.org
- /whats-on/silent-disco/
-LOCATION:the Painted Hall\, Painted Hall\, Old Royal Naval College\, King
-  William Walk\, Greenwich\, London\, SE10 9NN\, Greenwich\, London
-URL:https://ornc.org/whats-on/silent-disco/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_c4cc42cff95a4e3b9147e50a38ebf7fc-occ_23bd812063ba400091786941514
- 2e767@thingstodoinyourcity
+UID:cand_c4cc42cff95a4e3b9147e50a38ebf7fc-20261219@thingstodoinyourcity
 DTSTAMP:20261217T163121Z
-DTSTART:20261219T100000Z
-DTEND:20261220T180000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
 SUMMARY:Beats 360 Colour Studio
-DESCRIPTION:Free express colour analysis just outside the Apple Store: co
- lour experts find the palette that suits you\, and you can try out the l
- atest Beats 360 headphones. Walk-ins only.\nPrice: Free\nhttps://batters
- eapowerstation.co.uk/events/beats-360-colour-studio-2
+DESCRIPTION:Until Sun 20 Dec\, 10:00–18:00\nFree express colour analysi
+ s just outside the Apple Store: colour experts find the palette that sui
+ ts you\, and you can try out the latest Beats 360 headphones. Walk-ins o
+ nly.\nPrice: Free\nhttps://batterseapowerstation.co.uk/events/beats-360-
+ colour-studio-2
 LOCATION:Battersea Power Station\, Ground Floor\, Turbine Hall A\, Batter
  sea Power Station\, Circus Road West\, London\, Battersea\, London
 URL:https://batterseapowerstation.co.uk/events/beats-360-colour-studio-2
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_8f51445cf59d4c4d8b04ec8dbadc8fa8-occ_789f529359e440ae8838a510819
- 7e11b@thingstodoinyourcity
+UID:cand_7b1eb28379ff4cf39c23bbbd2d6f8faf-20261219@thingstodoinyourcity
+DTSTAMP:20261217T160840Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+SUMMARY:Thriftmas Market
+DESCRIPTION:Until Sun 20 Dec\, 10:00–17:00\nMore than 60 traders sell v
+ intage finds\, preloved fashion and artist-made gifts. It is designed fo
+ r sustainable gift shopping with affordable finds.\nPrice: Free\nhttps:/
+ /www.facebook.com/events/1283706896236817
+LOCATION:Abney Public Hall and Room 71–73\, 73A Stoke Newington Church 
+ Street\, London N16 0AS\, Stoke Newington\, London
+URL:https://www.facebook.com/events/1283706896236817
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cand_e03163d011f04d79a8e1b4007f7529b2-20261219T120000Z@thingstodoinyo
+ urcity
+DTSTAMP:20261218T190047Z
+DTSTART:20261219T120000Z
+DTEND:20261219T150000Z
+SUMMARY:Reindeer Encounters
+DESCRIPTION:Real reindeer visit the riverside this Christmas for visitors
+  to stroke and feed. Time with them is managed so as many people as poss
+ ible can meet them.\nPrice: Free\nhttps://www.fulhampier.com/whats-on/ev
+ ent?event_no=108903
+LOCATION:Fulham Pier\, Fulham Pier\, London SW6 6HH\, Fulham\, London
+URL:https://www.fulhampier.com/whats-on/event?event_no=108903
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cand_8f51445cf59d4c4d8b04ec8dbadc8fa8-20261219T140000Z@thingstodoinyo
+ urcity
 DTSTAMP:20261217T234426Z
 DTSTART:20261219T140000Z
 DTEND:20261219T180000Z
@@ -94,39 +99,11 @@ DESCRIPTION:The film Spider-Man: Across the Spider-Verse on a huge HD scr
 LOCATION:Eventim Apollo\, 45 Queen Caroline Street\, Hammersmith\, London
   W6 9QH\, United Kingdom\, Hammersmith\, London
 URL:https://www.eventimapollo.com/events/spider-man/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_6ab516d64b2343fe8568895e1d5f628e-occ_9ed580c2471c422e85b62195122
- 282f1@thingstodoinyourcity
-DTSTAMP:20261216T172251Z
-DTSTART:20261218T110000Z
-DTEND:20261218T220000Z
-SUMMARY:God’s Own Junkyard
-DESCRIPTION:Part shop\, part gallery and part museum in Walthamstow: Euro
- pe's largest collection of neon signs\, with salvaged signs and old film
-  props\, most of it for sale\, and a café-bar.\nPrice: Free\nhttps://ww
- w.godsownjunkyard.co.uk/
-LOCATION:God's Own Junkyard\, Unit 12\, Ravenswood Industrial Estate\, Sh
- ernhall Street\, London E17 9HQ\, Walthamstow\, London
-URL:https://www.godsownjunkyard.co.uk/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_e03163d011f04d79a8e1b4007f7529b2-occ_1bd73cbaf20d432eaa63e24a21d
- 4bb3c@thingstodoinyourcity
-DTSTAMP:20261218T190047Z
-DTSTART:20261219T120000Z
-DTEND:20261219T150000Z
-SUMMARY:Reindeer Encounters
-DESCRIPTION:Real reindeer visit the riverside this Christmas for visitors
-  to stroke and feed. Time with them is managed so as many people as poss
- ible can meet them.\nPrice: Free\nhttps://www.fulhampier.com/whats-on/ev
- ent?event_no=108903
-LOCATION:Fulham Pier\, Fulham Pier\, London SW6 6HH\, Fulham\, London
-URL:https://www.fulhampier.com/whats-on/event?event_no=108903
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_ab22ff9632d34842b63f86d520ccab4b-occ_b978a9c6b4124ad5bf9fad3246c
- fa247@thingstodoinyourcity
+UID:cand_ab22ff9632d34842b63f86d520ccab4b-20261219T160000Z@thingstodoinyo
+ urcity
 DTSTAMP:20261205T053321Z
 DTSTART:20261219T160000Z
 SUMMARY:Brassmas
@@ -137,682 +114,38 @@ DESCRIPTION:A live brass band plays Christmas classics\, pop bangers and
 LOCATION:Flat Iron Square\, 45 Southwark Street\, London SE1 9HP\, London
   Bridge\, London
 URL:https://flatironsquare.co.uk/event/brassmas/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_7b1eb28379ff4cf39c23bbbd2d6f8faf-occ_a238615d31954beb90f0601787f
- 7c187@thingstodoinyourcity
-DTSTAMP:20261217T160840Z
-DTSTART:20261219T100000Z
-DTEND:20261220T170000Z
-SUMMARY:Thriftmas Market
-DESCRIPTION:More than 60 traders sell vintage finds\, preloved fashion an
- d artist-made gifts. It is designed for sustainable gift shopping with a
- ffordable finds.\nPrice: Free\nhttps://www.facebook.com/events/128370689
- 6236817
-LOCATION:Abney Public Hall and Room 71–73\, 73A Stoke Newington Church 
- Street\, London N16 0AS\, Stoke Newington\, London
-URL:https://www.facebook.com/events/1283706896236817
+UID:cand_ab4c3f601b4a461a9e1aea9478754459-20261219T200000Z@thingstodoinyo
+ urcity
+DTSTAMP:20261216T161011Z
+DTSTART:20261219T200000Z
+DTEND:20261219T230000Z
+SUMMARY:Silent Disco in the Painted Hall
+DESCRIPTION:A silent disco in the Old Royal Naval College's Painted Hall\
+ , with three headphone channels of pop\, R&B and indie hits and a bar. F
+ or adults 18 and over.\nPrice: £40\; concessions £30\nhttps://ornc.org
+ /whats-on/silent-disco/
+LOCATION:the Painted Hall\, Painted Hall\, Old Royal Naval College\, King
+  William Walk\, Greenwich\, London\, SE10 9NN\, Greenwich\, London
+URL:https://ornc.org/whats-on/silent-disco/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_ea878eb1680141c7ade1417f4c4c3a80-occ_5ccee992d034402ca0835cbf7c6
- 1b014@thingstodoinyourcity
-DTSTAMP:20261216T181347Z
-DTSTART:20261218T110000Z
-DTEND:20261220T180000Z
-SUMMARY:Vintage & Handmade Christmas Market
-DESCRIPTION:An indoor Christmas market of vintage and handmade things: vi
- ntage Chanel\, Mikimoto and Tasaki pearls\, handmade jewellery\, felt do
- lls\, crochet and illustrated cards. Dogs welcome.\nPrice: Free\nhttps:/
- /www.skiddle.com/whats-on/London/No.42-Coffee-Junction/Vintage--Handmade
- -Christmas-Market---Old-Street-London/43342094/
-LOCATION:No.42 Coffee Junction\, 42 Provost Street\, London N1 7SU\, Old 
- Street\, London
-URL:https://www.skiddle.com/whats-on/London/No.42-Coffee-Junction/Vintage
- --Handmade-Christmas-Market---Old-Street-London/43342094/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_cc6e72ffa68a4d03b57c85606f5eb663-occ_428567bfc8644d3aba86155b214
- f1652@thingstodoinyourcity
-DTSTAMP:20261217T220713Z
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20270117
-SUMMARY:Freddie Mercury: Splendid Things
-DESCRIPTION:Eight looks span Freddie Mercury's career\, from music videos
-  to performances. The free\, no-ticket trail runs across the museum.\nPr
- ice: Free\; no booking needed\nhttps://www.vam.ac.uk/exhibitions/freddie
- -mercury-splendid-things
-LOCATION:V&A South Kensington\, Cromwell Road\, London SW7 2RL\, South Ke
- nsington\, London
-URL:https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_cc6e72ffa68a4d03b57c85606f5eb663-occ_db775a7a49cc4273b24602a851d
- b4e2c@thingstodoinyourcity
-DTSTAMP:20261217T220713Z
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20270117
-SUMMARY:Freddie Mercury: Splendid Things
-DESCRIPTION:Eight looks span Freddie Mercury's career\, from music videos
-  to performances. The free\, no-ticket trail runs across the museum.\nPr
- ice: Free\; no booking needed\nhttps://www.vam.ac.uk/exhibitions/freddie
- -mercury-splendid-things
-LOCATION:V&A South Kensington\, Cromwell Road\, London SW7 2RL\, South Ke
- nsington\, London
-URL:https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_cc6e72ffa68a4d03b57c85606f5eb663-occ_63125b051c274e43a57bf079510
- 90534@thingstodoinyourcity
-DTSTAMP:20261217T220713Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20270117
-SUMMARY:Freddie Mercury: Splendid Things
-DESCRIPTION:Eight looks span Freddie Mercury's career\, from music videos
-  to performances. The free\, no-ticket trail runs across the museum.\nPr
- ice: Free\; no booking needed\nhttps://www.vam.ac.uk/exhibitions/freddie
- -mercury-splendid-things
-LOCATION:V&A South Kensington\, Cromwell Road\, London SW7 2RL\, South Ke
- nsington\, London
-URL:https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_cc6e72ffa68a4d03b57c85606f5eb663-occ_6c9ee0f994e14627a6e316d7758
- 5a51e@thingstodoinyourcity
-DTSTAMP:20261217T220713Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20270117
-SUMMARY:Freddie Mercury: Splendid Things
-DESCRIPTION:Eight looks span Freddie Mercury's career\, from music videos
-  to performances. The free\, no-ticket trail runs across the museum.\nPr
- ice: Free\; no booking needed\nhttps://www.vam.ac.uk/exhibitions/freddie
- -mercury-splendid-things
-LOCATION:V&A South Kensington\, Cromwell Road\, London SW7 2RL\, South Ke
- nsington\, London
-URL:https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_cc6e72ffa68a4d03b57c85606f5eb663-occ_8020923a3f1d410ebcf5b00a6c2
- 4eca3@thingstodoinyourcity
-DTSTAMP:20261217T220713Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20270117
-SUMMARY:Freddie Mercury: Splendid Things
-DESCRIPTION:Eight looks span Freddie Mercury's career\, from music videos
-  to performances. The free\, no-ticket trail runs across the museum.\nPr
- ice: Free\; no booking needed\nhttps://www.vam.ac.uk/exhibitions/freddie
- -mercury-splendid-things
-LOCATION:V&A South Kensington\, Cromwell Road\, London SW7 2RL\, South Ke
- nsington\, London
-URL:https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_cc6e72ffa68a4d03b57c85606f5eb663-occ_938a6286b61b4948a5914d7a081
- d8c80@thingstodoinyourcity
-DTSTAMP:20261217T220713Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20270117
-SUMMARY:Freddie Mercury: Splendid Things
-DESCRIPTION:Eight looks span Freddie Mercury's career\, from music videos
-  to performances. The free\, no-ticket trail runs across the museum.\nPr
- ice: Free\; no booking needed\nhttps://www.vam.ac.uk/exhibitions/freddie
- -mercury-splendid-things
-LOCATION:V&A South Kensington\, Cromwell Road\, London SW7 2RL\, South Ke
- nsington\, London
-URL:https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_cc6e72ffa68a4d03b57c85606f5eb663-occ_643a4da6499c4f3288331c695a7
- 3570f@thingstodoinyourcity
-DTSTAMP:20261217T220713Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20270117
-SUMMARY:Freddie Mercury: Splendid Things
-DESCRIPTION:Eight looks span Freddie Mercury's career\, from music videos
-  to performances. The free\, no-ticket trail runs across the museum.\nPr
- ice: Free\; no booking needed\nhttps://www.vam.ac.uk/exhibitions/freddie
- -mercury-splendid-things
-LOCATION:V&A South Kensington\, Cromwell Road\, London SW7 2RL\, South Ke
- nsington\, London
-URL:https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_cc6e72ffa68a4d03b57c85606f5eb663-occ_e5793a53f5a44023a6132a1c1c1
- 21e69@thingstodoinyourcity
-DTSTAMP:20261217T220713Z
-DTSTART;VALUE=DATE:20270117
-SUMMARY:Freddie Mercury: Splendid Things
-DESCRIPTION:Eight looks span Freddie Mercury's career\, from music videos
-  to performances. The free\, no-ticket trail runs across the museum.\nPr
- ice: Free\; no booking needed\nhttps://www.vam.ac.uk/exhibitions/freddie
- -mercury-splendid-things
-LOCATION:V&A South Kensington\, Cromwell Road\, London SW7 2RL\, South Ke
- nsington\, London
-URL:https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_b47fea48810c49398731cc6d2a712406-occ_bfaa16b8e76245faa7a49da240e
- 69460@thingstodoinyourcity
-DTSTAMP:20261128T171113Z
-DTSTART:20261126T110000Z
-DTEND:20261222T200000Z
-SUMMARY:Remixed Roller Rink
-DESCRIPTION:A neon-lit indoor roller rink behind Coal Drops Yard\, with f
- estive floor fillers from guest DJs including drag star Ella Vaday. Each
-  session lasts 45 minutes.\nPrice: £12+
-LOCATION:Lewis Cubitt Square\, Lewis Cubitt Square\, King's Cross\, N1C 4
- DR\, King's Cross\, London
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_29bcebf52719460fafb119aa3201c623-occ_ff6289668c1d44e38ce7b4c0e16
- c44e4@thingstodoinyourcity
-DTSTAMP:20261202T014451Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261231
-SUMMARY:London Museum opens in Smithfield
-DESCRIPTION:Explore galleries\, themed tours and never-before-seen object
- s spanning thousands of years of London's history. Food\, shopping and e
- vening programming extend the visit.\nPrice: Free\; booking recommended\
- nhttps://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/
-LOCATION:London Museum\, Smithfield\, London EC1A 9AG\, Smithfield\, Lond
- on
-URL:https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission
- /
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_7a5df9027aa944beab5096abc131edce-occ_ed91d57c809248e09246812a333
- 6adad@thingstodoinyourcity
-DTSTAMP:20261218T104424Z
-DTSTART:20261118T110000Z
-DTEND:20270103T210000Z
-SUMMARY:The Queen's House Ice Rink
-DESCRIPTION:Skate outdoors in Greenwich's UNESCO World Heritage Site\, wi
- th views of the Thames and Canary Wharf. Special sessions are offered fo
- r toddlers\, students and SEND families.\nPrice: From £19\nhttps://theq
- ueenshouseicerink.com/
-LOCATION:Queen's House\, Romney Rd\, London SE10 9NF\, Greenwich\, London
-URL:https://thequeenshouseicerink.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_7a5df9027aa944beab5096abc131edce-occ_d3867609334c497e8b95105a057
- 66db0@thingstodoinyourcity
-DTSTAMP:20261218T104424Z
-DTSTART:20261123T160000Z
-DTEND:20261218T210000Z
-SUMMARY:The Queen's House Ice Rink
-DESCRIPTION:Skate outdoors in Greenwich's UNESCO World Heritage Site\, wi
- th views of the Thames and Canary Wharf. Special sessions are offered fo
- r toddlers\, students and SEND families.\nPrice: From £19\nhttps://theq
- ueenshouseicerink.com/
-LOCATION:Queen's House\, Romney Rd\, London SE10 9NF\, Greenwich\, London
-URL:https://thequeenshouseicerink.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_be265cdf2c4945d8a75d69704974c4e0-occ_e6f2b4e9c4eb43dfa0501f20d7e
- fce38@thingstodoinyourcity
-DTSTAMP:20261218T014017Z
-DTSTART:20261112T150000Z
-DTEND;VALUE=DATE:20261231
-SUMMARY:White Christmas at Seven Dials Market
-DESCRIPTION:Snow falls inside the Covent Garden food hall every day at 3p
- m and 8pm\, with Baileys cocktails\, traders' festive specials and live 
- music on Fridays and Saturdays.\nPrice: Free\nhttps://www.sevendialsmark
- et.com/whats-on/white-christmas/
-LOCATION:Seven Dials Market\, Covent Garden\, London\, London
-URL:https://www.sevendialsmarket.com/whats-on/white-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_be265cdf2c4945d8a75d69704974c4e0-occ_685431d1d4b14a6aa509bffd1f8
- 1b1f3@thingstodoinyourcity
-DTSTAMP:20261218T014017Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261231
-SUMMARY:White Christmas at Seven Dials Market
-DESCRIPTION:Snow falls inside the Covent Garden food hall every day at 3p
- m and 8pm\, with Baileys cocktails\, traders' festive specials and live 
- music on Fridays and Saturdays.\nPrice: Free\nhttps://www.sevendialsmark
- et.com/whats-on/white-christmas/
-LOCATION:Seven Dials Market\, Covent Garden\, London\, London
-URL:https://www.sevendialsmarket.com/whats-on/white-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_be265cdf2c4945d8a75d69704974c4e0-occ_a9878ba6cf0b4dcb9a94e2adbb6
- 2b520@thingstodoinyourcity
-DTSTAMP:20261218T014017Z
-DTSTART:20261113T150000Z
-DTEND;VALUE=DATE:20261231
-SUMMARY:White Christmas at Seven Dials Market
-DESCRIPTION:Snow falls inside the Covent Garden food hall every day at 3p
- m and 8pm\, with Baileys cocktails\, traders' festive specials and live 
- music on Fridays and Saturdays.\nPrice: Free\nhttps://www.sevendialsmark
- et.com/whats-on/white-christmas/
-LOCATION:Seven Dials Market\, Covent Garden\, London\, London
-URL:https://www.sevendialsmarket.com/whats-on/white-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_be265cdf2c4945d8a75d69704974c4e0-occ_5921112ffb544d04a4678425354
- de4f1@thingstodoinyourcity
-DTSTAMP:20261218T014017Z
-DTSTART:20261113T200000Z
-DTEND;VALUE=DATE:20261231
-SUMMARY:White Christmas at Seven Dials Market
-DESCRIPTION:Snow falls inside the Covent Garden food hall every day at 3p
- m and 8pm\, with Baileys cocktails\, traders' festive specials and live 
- music on Fridays and Saturdays.\nPrice: Free\nhttps://www.sevendialsmark
- et.com/whats-on/white-christmas/
-LOCATION:Seven Dials Market\, Covent Garden\, London\, London
-URL:https://www.sevendialsmarket.com/whats-on/white-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_0b758994f8e649aab3ba9f3e2af1f38f-occ_33926bbb825849dbab8be320c61
- 67322@thingstodoinyourcity
-DTSTAMP:20261217T222526Z
-DTSTART:20261013T090000Z
-DTEND:20270411T170000Z
-SUMMARY:Hyundai Commission: Tarek Atoui
-DESCRIPTION:Atoui transforms the Turbine Hall into a vast sonic landscape
-  of bamboo pipes\, shengs and Korean drums. Visitors can sit or lie on s
- tones that vibrate with sound.\nPrice: Free\nhttps://www.tate.org.uk/wha
- ts-on/tate-modern/tarek-atoui
-LOCATION:Tate Modern\, London SE1 9TG\, Bankside\, London
-URL:https://www.tate.org.uk/whats-on/tate-modern/tarek-atoui
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_71f6d4998ad6460ba44ba6154cd8e6e8-occ_bae1e9afff8d4241a586e064651
- c0c66@thingstodoinyourcity
-DTSTAMP:20261214T092423Z
-DTSTART:20261121T100000Z
-DTEND:20261223T190000Z
-SUMMARY:Wembley Park Festive Market
-DESCRIPTION:Over 40 traders sell handmade gifts\, street food and festive
-  drinks in Market Square next to Wembley Stadium\, with live music every
-  market day and a 10-metre Christmas tree.\nPrice: Free\nhttps://wembley
- park.com/whats-on/wembley-park-festive-market-2026
-LOCATION:Wembley Park\, Market Square\, Wembley Park\, next to Wembley St
- adium\, London
-URL:https://wembleypark.com/whats-on/wembley-park-festive-market-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_71f6d4998ad6460ba44ba6154cd8e6e8-occ_cdff6dc47da54f92b2c35a7fb04
- 585fa@thingstodoinyourcity
-DTSTAMP:20261214T092423Z
-DTSTART:20261121T100000Z
-DTEND:20261223T190000Z
-SUMMARY:Wembley Park Festive Market
-DESCRIPTION:Over 40 traders sell handmade gifts\, street food and festive
-  drinks in Market Square next to Wembley Stadium\, with live music every
-  market day and a 10-metre Christmas tree.\nPrice: Free\nhttps://wembley
- park.com/whats-on/wembley-park-festive-market-2026
-LOCATION:Wembley Park\, Market Square\, Wembley Park\, next to Wembley St
- adium\, London
-URL:https://wembleypark.com/whats-on/wembley-park-festive-market-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_71f6d4998ad6460ba44ba6154cd8e6e8-occ_2cfa2a2231b44605b8cc833d03d
- a9c3f@thingstodoinyourcity
-DTSTAMP:20261214T092423Z
-DTSTART:20261219T100000Z
-DTEND:20261223T190000Z
-SUMMARY:Wembley Park Festive Market
-DESCRIPTION:Over 40 traders sell handmade gifts\, street food and festive
-  drinks in Market Square next to Wembley Stadium\, with live music every
-  market day and a 10-metre Christmas tree.\nPrice: Free\nhttps://wembley
- park.com/whats-on/wembley-park-festive-market-2026
-LOCATION:Wembley Park\, Market Square\, Wembley Park\, next to Wembley St
- adium\, London
-URL:https://wembleypark.com/whats-on/wembley-park-festive-market-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_263c4d9b396a439e8792a45545c1d4ea-occ_cb4db646647441e991c59df1d5f
- 95c3d@thingstodoinyourcity
-DTSTAMP:20261213T045353Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20270110
-SUMMARY:Justin Caguiat: Change Ringing
-DESCRIPTION:Thermochromic paintings shift with heat and light\, while bro
- nze bells ring in changing sequences. It is Caguiat's first UK instituti
- onal exhibition.\nPrice: FREE\nhttps://www.serpentinegalleries.org/whats
- -on/justin-caguiat-change-ringing
-LOCATION:Serpentine South Gallery\, Serpentine South\, Kensington Gardens
- \, London W2 3XA\, Kensington Gardens\, London
-URL:https://www.serpentinegalleries.org/whats-on/justin-caguiat-change-ri
- nging
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_263c4d9b396a439e8792a45545c1d4ea-occ_3167318caed24a6b8e50fad91cd
- eb591@thingstodoinyourcity
-DTSTAMP:20261213T045353Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20270110
-SUMMARY:Justin Caguiat: Change Ringing
-DESCRIPTION:Thermochromic paintings shift with heat and light\, while bro
- nze bells ring in changing sequences. It is Caguiat's first UK instituti
- onal exhibition.\nPrice: FREE\nhttps://www.serpentinegalleries.org/whats
- -on/justin-caguiat-change-ringing
-LOCATION:Serpentine South Gallery\, Serpentine South\, Kensington Gardens
- \, London W2 3XA\, Kensington Gardens\, London
-URL:https://www.serpentinegalleries.org/whats-on/justin-caguiat-change-ri
- nging
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_dd8da2bd4158412db440934974a6fdad-occ_e5b80d578ae24ea5a8cb3e565cf
- 8f581@thingstodoinyourcity
-DTSTAMP:20261111T135459Z
-DTSTART:20261219T073000Z
-DTEND:20261219T140000Z
-SUMMARY:Princess May Carboot Sale
-DESCRIPTION:Around 50 indoor and outdoor stalls offer second-hand goods a
- nd vintage finds. Toilets and refreshments are on site\, and sellers can
-  walk in without booking.\nPrice: £5 for early birds from 7.30am\; £1 
- from 9am to 2pm\nhttps://www.londoncarboot.com/venues/princess-may-schoo
- l/
-LOCATION:Princess May School\, Princess May School\, Barretts Grove\, Sto
- ke Newington\, London\, Hackney\, N16 8DF\, Hackney\, London
-URL:https://www.londoncarboot.com/venues/princess-may-school/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_8ae1fede9bc442509c9f09838e045445-occ_78402befca674a4faad0f67c470
- 4168d@thingstodoinyourcity
-DTSTAMP:20261213T123841Z
-DTSTART:20261102T110000Z
-DTEND:20270104T220000Z
-SUMMARY:Southbank Centre Winter Market
-DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
-  traders. Huts serve mulled wine\, churros and raclette\, with a riversi
- de fire pit.\nPrice: Free entry\nhttps://www.southbankcentre.co.uk/activ
- ity/winter-market/
-LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
- on\, South Bank\, London
-URL:https://www.southbankcentre.co.uk/activity/winter-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_8ae1fede9bc442509c9f09838e045445-occ_f466128184fd4a25aff837531f0
- a36f2@thingstodoinyourcity
-DTSTAMP:20261213T123841Z
-DTSTART:20261102T110000Z
-DTEND:20270104T220000Z
-SUMMARY:Southbank Centre Winter Market
-DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
-  traders. Huts serve mulled wine\, churros and raclette\, with a riversi
- de fire pit.\nPrice: Free entry\nhttps://www.southbankcentre.co.uk/activ
- ity/winter-market/
-LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
- on\, South Bank\, London
-URL:https://www.southbankcentre.co.uk/activity/winter-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_8ae1fede9bc442509c9f09838e045445-occ_f6514cd1d2ae40ecbe427482227
- c2fc9@thingstodoinyourcity
-DTSTAMP:20261213T123841Z
-DTSTART:20261102T110000Z
-DTEND:20270103T220000Z
-SUMMARY:Southbank Centre Winter Market
-DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
-  traders. Huts serve mulled wine\, churros and raclette\, with a riversi
- de fire pit.\nPrice: Free entry\nhttps://www.southbankcentre.co.uk/activ
- ity/winter-market/
-LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
- on\, South Bank\, London
-URL:https://www.southbankcentre.co.uk/activity/winter-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_8ae1fede9bc442509c9f09838e045445-occ_54c7d912a5f54b1badb024f83cc
- 8cbbe@thingstodoinyourcity
-DTSTAMP:20261213T123841Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20270103
-SUMMARY:Southbank Centre Winter Market
-DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
-  traders. Huts serve mulled wine\, churros and raclette\, with a riversi
- de fire pit.\nPrice: Free entry\nhttps://www.southbankcentre.co.uk/activ
- ity/winter-market/
-LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
- on\, South Bank\, London
-URL:https://www.southbankcentre.co.uk/activity/winter-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_8ae1fede9bc442509c9f09838e045445-occ_5bc08269957043049b317c2199e
- 56082@thingstodoinyourcity
-DTSTAMP:20261213T123841Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20270103
-SUMMARY:Southbank Centre Winter Market
-DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
-  traders. Huts serve mulled wine\, churros and raclette\, with a riversi
- de fire pit.\nPrice: Free entry\nhttps://www.southbankcentre.co.uk/activ
- ity/winter-market/
-LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
- on\, South Bank\, London
-URL:https://www.southbankcentre.co.uk/activity/winter-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_8ae1fede9bc442509c9f09838e045445-occ_a3a150d5c1b84b8caf655c144a0
- a79b5@thingstodoinyourcity
-DTSTAMP:20261213T123841Z
-DTSTART:20261214T110000Z
-DTEND;VALUE=DATE:20270104
-SUMMARY:Southbank Centre Winter Market
-DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
-  traders. Huts serve mulled wine\, churros and raclette\, with a riversi
- de fire pit.\nPrice: Free entry\nhttps://www.southbankcentre.co.uk/activ
- ity/winter-market/
-LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
- on\, South Bank\, London
-URL:https://www.southbankcentre.co.uk/activity/winter-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_8ae1fede9bc442509c9f09838e045445-occ_8b1cf078cb304c59acba293d1f8
- dd036@thingstodoinyourcity
-DTSTAMP:20261213T123841Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20270104
-SUMMARY:Southbank Centre Winter Market
-DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
-  traders. Huts serve mulled wine\, churros and raclette\, with a riversi
- de fire pit.\nPrice: Free entry\nhttps://www.southbankcentre.co.uk/activ
- ity/winter-market/
-LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
- on\, South Bank\, London
-URL:https://www.southbankcentre.co.uk/activity/winter-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_8ae1fede9bc442509c9f09838e045445-occ_ff9fdbb5a9384df7aa5e4dfc4a4
- 2f8d5@thingstodoinyourcity
-DTSTAMP:20261213T123841Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20270104
-SUMMARY:Southbank Centre Winter Market
-DESCRIPTION:Wooden Alpine-style chalets sell gifts from independent craft
-  traders. Huts serve mulled wine\, churros and raclette\, with a riversi
- de fire pit.\nPrice: Free entry\nhttps://www.southbankcentre.co.uk/activ
- ity/winter-market/
-LOCATION:Southbank Centre\, Queen's Walk\, under Hungerford Bridge\, Lond
- on\, South Bank\, London
-URL:https://www.southbankcentre.co.uk/activity/winter-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_ced027bd10414158883344f98c0
- ceb1b@thingstodoinyourcity
-DTSTAMP:20261217T092002Z
-DTSTART:20261113T162000Z
-DTEND:20270103T220000Z
-SUMMARY:Christmas at Kew
-DESCRIPTION:Walk the iconic Christmas lights trail through a botanical wo
- rld of light and music. New light displays illuminate Kew Gardens in vib
- rant hues.\nPrice: £36\, children 4-15 £23\, under-4s free\; £1 booki
- ng fee\nhttps://www.kew.org/kew-gardens/whats-on/christmas
-LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
- TW9 3AE\, Kew\, London
-URL:https://www.kew.org/kew-gardens/whats-on/christmas
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_9f7ff8f3bd034ffca96f50fe1be
- a564a@thingstodoinyourcity
-DTSTAMP:20261217T092002Z
-DTSTART:20261115T162000Z
-DTEND;VALUE=DATE:20270103
-SUMMARY:Christmas at Kew
-DESCRIPTION:Walk the iconic Christmas lights trail through a botanical wo
- rld of light and music. New light displays illuminate Kew Gardens in vib
- rant hues.\nPrice: £36\, children 4-15 £23\, under-4s free\; £1 booki
- ng fee\nhttps://www.kew.org/kew-gardens/whats-on/christmas
-LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
- TW9 3AE\, Kew\, London
-URL:https://www.kew.org/kew-gardens/whats-on/christmas
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_0457548577ac456c8c6b9ef6d1b2170b-occ_c34aa6f66e354a6c8a4e3be8261
- 02f8a@thingstodoinyourcity
-DTSTAMP:20261217T092002Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20270110
-SUMMARY:Christmas at Kew
-DESCRIPTION:Walk the iconic Christmas lights trail through a botanical wo
- rld of light and music. New light displays illuminate Kew Gardens in vib
- rant hues.\nPrice: £36\, children 4-15 £23\, under-4s free\; £1 booki
- ng fee\nhttps://www.kew.org/kew-gardens/whats-on/christmas
-LOCATION:Kew Gardens\, Royal Botanic Gardens\, Kew\, Richmond\, London\, 
- TW9 3AE\, Kew\, London
-URL:https://www.kew.org/kew-gardens/whats-on/christmas
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_1524851953cb4daea363b3e9fac282a7-occ_1d4a3ea3bed24404acea9ad2bcb
- 0dc6b@thingstodoinyourcity
-DTSTAMP:20261217T091953Z
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20270103
-SUMMARY:Glide at Battersea Power Station
-DESCRIPTION:Glide has three interconnecting rinks and a 200-metre skate t
- rail with Thames views. Penguin skate aids help little ones join in\, an
- d festive food and drink are on offer.\nPrice: Adults £19.38-£22.80\, 
- children £11.98-£14.82\nhttps://batterseapowerstation.co.uk/events/gli
- de-at-battersea-power-station
-LOCATION:Battersea Power Station\, Circus Road West\, London\, Battersea\
- , London
-URL:https://batterseapowerstation.co.uk/events/glide-at-battersea-power-s
- tation
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_3f77c6fa31534e8282e363db036c1d6c-occ_cf8cd5b9d73e40ca89a317159d3
- bdcbe@thingstodoinyourcity
-DTSTAMP:20261126T222543Z
-DTSTART:20261105T150000Z
-DTEND:20261221T210000Z
-SUMMARY:The Ever After Garden
-DESCRIPTION:Over 30\,000 illuminated white roses light up Duke of York Sq
- uare for the festive season. Anyone can dedicate a rose to a loved one\,
-  supporting The Royal Marsden Cancer Charity.\nPrice: Free\nhttps://www.
- royalmarsden.org/ever-after-garden
-LOCATION:Duke of York Square\, Duke of York Square\, Chelsea\, London SW3
-  4LY\, Chelsea\, London
-URL:https://www.royalmarsden.org/ever-after-garden
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_3f77c6fa31534e8282e363db036c1d6c-occ_e36d58aaedb04eff9b9f81b2f14
- c4f21@thingstodoinyourcity
-DTSTAMP:20261126T222543Z
-DTSTART:20261105T150000Z
-DTEND:20261221T210000Z
-SUMMARY:The Ever After Garden
-DESCRIPTION:Over 30\,000 illuminated white roses light up Duke of York Sq
- uare for the festive season. Anyone can dedicate a rose to a loved one\,
-  supporting The Royal Marsden Cancer Charity.\nPrice: Free\nhttps://www.
- royalmarsden.org/ever-after-garden
-LOCATION:Duke of York Square\, Duke of York Square\, Chelsea\, London SW3
-  4LY\, Chelsea\, London
-URL:https://www.royalmarsden.org/ever-after-garden
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_3f77c6fa31534e8282e363db036c1d6c-occ_d45b547e40ab404db7aa1f3787e
- c1641@thingstodoinyourcity
-DTSTAMP:20261126T222543Z
-DTSTART:20261206T150000Z
+UID:cand_b472c9f0dceb4d09a6403b7d6a0ad610-20261220@thingstodoinyourcity
+DTSTAMP:20261216T155337Z
+DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:The Ever After Garden
-DESCRIPTION:Over 30\,000 illuminated white roses light up Duke of York Sq
- uare for the festive season. Anyone can dedicate a rose to a loved one\,
-  supporting The Royal Marsden Cancer Charity.\nPrice: Free\nhttps://www.
- royalmarsden.org/ever-after-garden
-LOCATION:Duke of York Square\, Duke of York Square\, Chelsea\, London SW3
-  4LY\, Chelsea\, London
-URL:https://www.royalmarsden.org/ever-after-garden
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_3f77c6fa31534e8282e363db036c1d6c-occ_505e93507fc644b28a6d77cb8de
- a6bdc@thingstodoinyourcity
-DTSTAMP:20261126T222543Z
-DTSTART;VALUE=DATE:20261209
-DTEND:20261221T210000Z
-SUMMARY:The Ever After Garden
-DESCRIPTION:Over 30\,000 illuminated white roses light up Duke of York Sq
- uare for the festive season. Anyone can dedicate a rose to a loved one\,
-  supporting The Royal Marsden Cancer Charity.\nPrice: Free\nhttps://www.
- royalmarsden.org/ever-after-garden
-LOCATION:Duke of York Square\, Duke of York Square\, Chelsea\, London SW3
-  4LY\, Chelsea\, London
-URL:https://www.royalmarsden.org/ever-after-garden
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_62bee3d50e6445dc969d12597213ac01-occ_19009a3a8d124d1aba75e1fa9ab
- 827ab@thingstodoinyourcity
-DTSTAMP:20261117T053233Z
-DTSTART:20261020T090000Z
-DTEND:20270117T170000Z
-SUMMARY:Hokusai: Thirty-six Views of Mount Fuji
-DESCRIPTION:Hokusai's complete Thirty-six Views of Mount Fuji\, made 1830
- -1833\, is shown in the UK for the first time. Its prints are among the 
- world's most iconic.\nPrice: £21.50\nhttps://www.dulwichpicturegallery.
- org.uk/whats-on/hokusai-thirty-six-views-of-mt-fuji-from-the-iuchi-colle
- ction
-LOCATION:Dulwich Picture Gallery\, Gallery Rd London SE21 7AD\, Dulwich\,
-  London
-URL:https://www.dulwichpicturegallery.org.uk/whats-on/hokusai-thirty-six-
- views-of-mt-fuji-from-the-iuchi-collection
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_62bee3d50e6445dc969d12597213ac01-occ_f46d928f6628424bb4bc9a53157
- 4ff3e@thingstodoinyourcity
-DTSTAMP:20261117T053233Z
-DTSTART:20261103T100000Z
-DTEND;VALUE=DATE:20270117
-SUMMARY:Hokusai: Thirty-six Views of Mount Fuji
-DESCRIPTION:Hokusai's complete Thirty-six Views of Mount Fuji\, made 1830
- -1833\, is shown in the UK for the first time. Its prints are among the 
- world's most iconic.\nPrice: £21.50\nhttps://www.dulwichpicturegallery.
- org.uk/whats-on/hokusai-thirty-six-views-of-mt-fuji-from-the-iuchi-colle
- ction
-LOCATION:Dulwich Picture Gallery\, Gallery Rd London SE21 7AD\, Dulwich\,
-  London
-URL:https://www.dulwichpicturegallery.org.uk/whats-on/hokusai-thirty-six-
- views-of-mt-fuji-from-the-iuchi-collection
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_62bee3d50e6445dc969d12597213ac01-occ_de7cbceb2bef492eb64e7ebdbe2
- c4973@thingstodoinyourcity
-DTSTAMP:20261117T053233Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20270117
-SUMMARY:Hokusai: Thirty-six Views of Mount Fuji
-DESCRIPTION:Hokusai's complete Thirty-six Views of Mount Fuji\, made 1830
- -1833\, is shown in the UK for the first time. Its prints are among the 
- world's most iconic.\nPrice: £21.50\nhttps://www.dulwichpicturegallery.
- org.uk/whats-on/hokusai-thirty-six-views-of-mt-fuji-from-the-iuchi-colle
- ction
-LOCATION:Dulwich Picture Gallery\, Gallery Rd London SE21 7AD\, Dulwich\,
-  London
-URL:https://www.dulwichpicturegallery.org.uk/whats-on/hokusai-thirty-six-
- views-of-mt-fuji-from-the-iuchi-collection
-END:VEVENT
-BEGIN:VEVENT
-UID:cand_278be941c6944d738ceb63f2f27a6961-occ_31e6c0d9d21a495c85f279b050e
- bc2f1@thingstodoinyourcity
-DTSTAMP:20261216T105611Z
-DTSTART:20261106T110000Z
-DTEND:20261231T193000Z
-SUMMARY:Tamagotchi Pop-Up Shop (30th Anniversary)
-DESCRIPTION:Tamagotchi opens its first UK pop-up in Soho for its 30th ann
- iversary. It has exclusive shells\, Tama Space\, London-themed merch\, p
- ins\, patches\, totes and plush.\nPrice: Free
-LOCATION:Tamagotchi Pop-Up\, 60 Broadwick Street\, Soho\, London W1F 7AN\
- , Soho\, London
+SUMMARY:Black Eats Christmas Market
+DESCRIPTION:Sun 20 Dec\, 11:00–17:00\nA festive Black Eats market of mo
+ re than 50 Black-owned retail stalls\, with DJs all day\, a photo booth\
+ , and free face painting and crafts for children. Free\; book an arrival
+  slot.\nPrice: Free\nhttps://wembleypark.com/whats-on/black-eats-christm
+ as-market-20-dec-26/
+LOCATION:BOXPARK Wembley\, Olympic Way\, HA9 0JT\, Wembley Park\, London
+URL:https://wembleypark.com/whats-on/black-eats-christmas-market-20-dec-2
+ 6/
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
