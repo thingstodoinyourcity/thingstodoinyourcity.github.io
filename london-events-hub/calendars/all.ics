@@ -71,21 +71,6 @@ URL:https://www.facebook.com/events/1283706896236817
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:cand_ab22ff9632d34842b63f86d520ccab4b-20261219T160000Z@thingstodoinyo
- urcity
-DTSTAMP:20261205T053321Z
-DTSTART:20261219T160000Z
-SUMMARY:Brassmas
-DESCRIPTION:A live brass band plays Christmas classics\, pop bangers and 
- floor fillers at Flat Iron Square by London Bridge\, every Saturday in D
- ecember from 4pm. Entry is free.\nPrice: Free\nhttps://flatironsquare.co
- .uk/event/brassmas/
-LOCATION:Flat Iron Square\, 45 Southwark Street\, London SE1 9HP\, London
-  Bridge\, London
-URL:https://flatironsquare.co.uk/event/brassmas/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:cand_b472c9f0dceb4d09a6403b7d6a0ad610-20261220@thingstodoinyourcity
 DTSTAMP:20261219T172416Z
 DTSTART;VALUE=DATE:20261220
@@ -100,6 +85,21 @@ LOCATION:BOXPARK Wembley\, BOXPARK Wembley\, Olympic Way\, HA9 0JT\, Wemb
  ley Park\, London
 URL:https://wembleypark.com/whats-on/black-eats-christmas-market-20-dec-2
  6/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cand_6ab516d64b2343fe8568895e1d5f628e-20261220T110000Z@thingstodoinyo
+ urcity
+DTSTAMP:20261220T034731Z
+DTSTART:20261220T110000Z
+SUMMARY:God’s Own Junkyard
+DESCRIPTION:Part shop\, part gallery and part museum in Walthamstow: Euro
+ pe's largest collection of neon signs\, with salvaged signs and old film
+  props\, most of it for sale\, and a café-bar.\nPrice: Free\nhttps://ww
+ w.godsownjunkyard.co.uk/
+LOCATION:God’s Own Junkyard\, Unit 12\, Ravenswood Industrial Estate\, 
+ Shernhall Street\, London E17 9HQ\, Walthamstow\, London
+URL:https://www.godsownjunkyard.co.uk/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
