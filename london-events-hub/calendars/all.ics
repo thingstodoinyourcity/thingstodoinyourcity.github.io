@@ -7,19 +7,4 @@ X-WR-CALNAME:London This Week
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
-BEGIN:VEVENT
-UID:cand_6ab516d64b2343fe8568895e1d5f628e-20261220T110000Z@thingstodoinyo
- urcity
-DTSTAMP:20261220T034731Z
-DTSTART:20261220T110000Z
-SUMMARY:God’s Own Junkyard
-DESCRIPTION:Part shop\, part gallery and part museum in Walthamstow: Euro
- pe's largest collection of neon signs\, with salvaged signs and old film
-  props\, most of it for sale\, and a café-bar.\nPrice: Free\nhttps://ww
- w.godsownjunkyard.co.uk/
-LOCATION:God’s Own Junkyard\, Unit 12\, Ravenswood Industrial Estate\, 
- Shernhall Street\, London E17 9HQ\, Walthamstow\, London
-URL:https://www.godsownjunkyard.co.uk/
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
